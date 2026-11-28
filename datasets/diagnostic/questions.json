@@ -1,0 +1,242 @@
+[
+  {
+    "id": "diag_001",
+    "skill": "listening",
+    "type": "multiple_choice",
+    "prompt": "Transcript proxy (NOT audio): You hear a community centre receptionist say, 'The photography workshop has moved to Thursday evening at 6:30, and participants should bring their own camera.' Question: When is the photography workshop?",
+    "options": ["Wednesday evening at 6:30", "Thursday evening at 6:30", "Thursday morning at 6:30", "Friday evening at 6:30"],
+    "answer": "Thursday evening at 6:30",
+    "audio_status": "text_proxy",
+    "note": "Đây là bài kiểm tra thay thế bằng văn bản, KHÔNG phải đánh giá kỹ năng nghe hiểu audio thật. / This is a text proxy, NOT a real listening decode assessment."
+  },
+  {
+    "id": "diag_002",
+    "skill": "listening",
+    "type": "short_answer",
+    "prompt": "Transcript proxy (NOT audio): 'The library will close early at 4:45 p.m. on Friday for staff training.' Question: What time will the library close on Friday?",
+    "options": null,
+    "answer": "4:45 p.m.",
+    "audio_status": "text_proxy",
+    "note": "Đây là bài kiểm tra thay thế bằng văn bản, KHÔNG phải đánh giá kỹ năng nghe hiểu audio thật. / This is a text proxy, NOT a real listening decode assessment."
+  },
+  {
+    "id": "diag_003",
+    "skill": "listening",
+    "type": "multiple_choice",
+    "prompt": "Transcript proxy (NOT audio): A student says, 'I planned to take the bus, but because of the rain I booked a taxi instead.' Question: How did the student travel?",
+    "options": ["By bus", "By taxi", "By train", "On foot"],
+    "answer": "By taxi",
+    "audio_status": "text_proxy",
+    "note": "Đây là bài kiểm tra thay thế bằng văn bản, KHÔNG phải đánh giá kỹ năng nghe hiểu audio thật. / This is a text proxy, NOT a real listening decode assessment."
+  },
+  {
+    "id": "diag_004",
+    "skill": "reading",
+    "type": "multiple_choice",
+    "prompt": "Passage: Many cities are planting trees along busy roads. Trees can reduce noise, provide shade, and improve air quality. However, planting trees requires long-term maintenance and enough space for roots to grow. Question: According to the passage, what is one challenge of planting trees in cities?",
+    "options": ["Trees increase road noise", "Trees require long-term maintenance", "Trees eliminate air pollution completely", "Trees grow well without space"],
+    "answer": "Trees require long-term maintenance",
+    "audio_status": null,
+    "note": null
+  },
+  {
+    "id": "diag_005",
+    "skill": "reading",
+    "type": "true_false_not_given",
+    "prompt": "Passage: The city museum opened in 1992 and introduced free entry on the first Sunday of every month in 2018. Visitor numbers increased after the free-entry policy began. Statement: The museum has always offered free entry on the first Sunday of every month.",
+    "options": ["True", "False", "Not Given"],
+    "answer": "False",
+    "audio_status": null,
+    "note": null
+  },
+  {
+    "id": "diag_006",
+    "skill": "reading",
+    "type": "short_answer",
+    "prompt": "Passage: Researchers tested a new water filter in three villages. After six months, the filter reduced bacteria levels by 80%, but users reported that replacement parts were difficult to find. Question: By how much did the filter reduce bacteria levels?",
+    "options": null,
+    "answer": "80%",
+    "audio_status": null,
+    "note": null
+  },
+  {
+    "id": "diag_007",
+    "skill": "writing",
+    "type": "written_response",
+    "prompt": "Writing Task 2 (diagnostic): Some people think students should study subjects they enjoy, while others believe they should focus on subjects that are useful for future jobs. Discuss both views and give your opinion. Write at least 150 words in this diagnostic setting.",
+    "options": null,
+    "answer": null,
+    "audio_status": null,
+    "note": "Đánh giá bằng AI/văn bản, không có đáp án cố định. / Assessed by text/AI, no fixed answer key."
+  },
+  {
+    "id": "diag_008",
+    "skill": "writing",
+    "type": "written_response",
+    "prompt": "Writing Task 1 Academic (diagnostic): The table shows average monthly public transport use per person in City X: 2015 Bus 12 trips, Train 8 trips; 2025 Bus 9 trips, Train 14 trips. Summarise the main features and make comparisons.",
+    "options": null,
+    "answer": null,
+    "audio_status": null,
+    "note": "Đánh giá bằng AI/văn bản, không có đáp án cố định. / Assessed by text/AI, no fixed answer key."
+  },
+  {
+    "id": "diag_009",
+    "skill": "writing",
+    "type": "written_response",
+    "prompt": "Writing Task 1 General (diagnostic): You bought a laptop online, but it arrived damaged. Write a letter to the customer service department describing the problem, explaining what inconvenience it caused, and stating what you want the company to do.",
+    "options": null,
+    "answer": null,
+    "audio_status": null,
+    "note": "Đánh giá bằng AI/văn bản, không có đáp án cố định. / Assessed by text/AI, no fixed answer key."
+  },
+  {
+    "id": "diag_010",
+    "skill": "speaking",
+    "type": "spoken_response",
+    "prompt": "Speaking Part 1: Describe your hometown. Where is it, and what do you like about it? Give a response of about 30-45 seconds.",
+    "options": null,
+    "answer": null,
+    "audio_status": null,
+    "note": "Đánh giá bằng AI/văn bản hoặc ghi âm phiên âm; không có đáp án cố định. / Assessed by text/AI or transcript; no fixed answer key."
+  },
+  {
+    "id": "diag_011",
+    "skill": "speaking",
+    "type": "spoken_response",
+    "prompt": "Speaking Part 2: Describe a time when you had to learn something quickly. You should say what you learned, why you had to learn it quickly, how you learned it, and how you felt about the experience.",
+    "options": null,
+    "answer": null,
+    "audio_status": null,
+    "note": "Đánh giá bằng AI/văn bản hoặc ghi âm phiên âm; không có đáp án cố định. / Assessed by text/AI or transcript; no fixed answer key."
+  },
+  {
+    "id": "diag_012",
+    "skill": "speaking",
+    "type": "spoken_response",
+    "prompt": "Speaking Part 3: Do you think technology makes it easier or harder for people to learn new skills? Explain your view with reasons and examples.",
+    "options": null,
+    "answer": null,
+    "audio_status": null,
+    "note": "Đánh giá bằng AI/văn bản hoặc ghi âm phiên âm; không có đáp án cố định. / Assessed by text/AI or transcript; no fixed answer key."
+  },
+  {
+    "id": "diag_013",
+    "skill": "grammar",
+    "type": "multiple_choice",
+    "prompt": "Choose the correct sentence: 'If I ___ more time, I would join the evening class.'",
+    "options": ["have", "had", "will have", "am having"],
+    "answer": "had",
+    "audio_status": null,
+    "note": null
+  },
+  {
+    "id": "diag_014",
+    "skill": "grammar",
+    "type": "multiple_choice",
+    "prompt": "Choose the correct option: 'The report ___ by the team before the meeting started.'",
+    "options": ["was finished", "finished", "has finished", "is finishing"],
+    "answer": "was finished",
+    "audio_status": null,
+    "note": null
+  },
+  {
+    "id": "diag_015",
+    "skill": "grammar",
+    "type": "short_answer",
+    "prompt": "Correct the error in this sentence and write the corrected sentence: 'She suggested to go to the library after class.'",
+    "options": null,
+    "answer": "She suggested going to the library after class.",
+    "audio_status": null,
+    "note": null
+  },
+  {
+    "id": "diag_016",
+    "skill": "vocabulary",
+    "type": "multiple_choice",
+    "prompt": "Choose the word closest in meaning to 'mitigate' in this sentence: 'The city introduced new measures to mitigate traffic congestion.'",
+    "options": ["increase", "reduce", "ignore", "describe"],
+    "answer": "reduce",
+    "audio_status": null,
+    "note": null
+  },
+  {
+    "id": "diag_017",
+    "skill": "vocabulary",
+    "type": "multiple_choice",
+    "prompt": "Choose the best collocation: 'The government launched a public awareness ___ to reduce plastic waste.'",
+    "options": ["campaign", "traffic", "homework", "engine"],
+    "answer": "campaign",
+    "audio_status": null,
+    "note": null
+  },
+  {
+    "id": "diag_018",
+    "skill": "vocabulary",
+    "type": "short_answer",
+    "prompt": "Write one academic word that means 'to make something bigger or more important'.",
+    "options": null,
+    "answer": "emphasize",
+    "audio_status": null,
+    "note": "Acceptable alternatives may include 'highlight' or 'underscore' in human review, but this diagnostic key uses 'emphasize'."
+  },
+  {
+    "id": "diag_019",
+    "skill": "fluency",
+    "type": "spoken_response",
+    "prompt": "Fluency check: Speak for 45-60 seconds about a challenge you faced recently. Focus on speaking continuously, organizing ideas clearly, and connecting ideas with simple linking words.",
+    "options": null,
+    "answer": null,
+    "audio_status": null,
+    "note": "Đánh giá độ trôi chảy bằng AI/văn bản hoặc phiên âm; không có đáp án cố định. / Assessed for fluency by text/AI or transcript; no fixed answer key."
+  },
+  {
+    "id": "diag_020",
+    "skill": "fluency",
+    "type": "spoken_response",
+    "prompt": "Fluency check: Give a 1-minute opinion on whether students should have part-time jobs. Try to develop your answer with at least two reasons.",
+    "options": null,
+    "answer": null,
+    "audio_status": null,
+    "note": "Đánh giá độ trôi chảy bằng AI/văn bản hoặc phiên âm; không có đáp án cố định. / Assessed for fluency by text/AI or transcript; no fixed answer key."
+  },
+  {
+    "id": "diag_021",
+    "skill": "fluency",
+    "type": "written_response",
+    "prompt": "Fluency-in-writing check: Write a coherent paragraph (80-120 words) explaining one habit that helps you learn effectively. Focus on clear idea flow and linking.",
+    "options": null,
+    "answer": null,
+    "audio_status": null,
+    "note": "Đánh giá bằng AI/văn bản; không có đáp án cố định. / Assessed by text/AI; no fixed answer key."
+  },
+  {
+    "id": "diag_022",
+    "skill": "pronunciation",
+    "type": "spoken_response",
+    "prompt": "Pronunciation check: Read aloud: 'Regular practice helps learners pronounce difficult words more clearly and confidently.' Record or provide a transcript/self-assessment note if audio is unavailable.",
+    "options": null,
+    "answer": null,
+    "audio_status": null,
+    "note": "Đánh giá phát âm bằng AI/audio hoặc tự đánh giá có hỗ trợ văn bản; không có đáp án cố định. / Assessed for pronunciation by AI/audio or text-supported self-report; no fixed answer key."
+  },
+  {
+    "id": "diag_023",
+    "skill": "pronunciation",
+    "type": "spoken_response",
+    "prompt": "Pronunciation check: Say these words clearly: 'think', 'three', 'world', 'development', 'comfortable'. Then use two of them in a sentence.",
+    "options": null,
+    "answer": null,
+    "audio_status": null,
+    "note": "Đánh giá phát âm bằng AI/audio hoặc tự đánh giá có hỗ trợ văn bản; không có đáp án cố định. / Assessed for pronunciation by AI/audio or text-supported self-report; no fixed answer key."
+  },
+  {
+    "id": "diag_024",
+    "skill": "pronunciation",
+    "type": "spoken_response",
+    "prompt": "Pronunciation check: Read aloud with natural stress and intonation: 'Although public transport can be crowded, it is often cheaper and more environmentally friendly than driving alone.'",
+    "options": null,
+    "answer": null,
+    "audio_status": null,
+    "note": "Đánh giá phát âm bằng AI/audio hoặc tự đánh giá có hỗ trợ văn bản; không có đáp án cố định. / Assessed for pronunciation by AI/audio or text-supported self-report; no fixed answer key."
+  }
+]

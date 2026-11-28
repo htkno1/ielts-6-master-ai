@@ -1,0 +1,539 @@
+[
+  {
+    "id": "strat_read_tfng",
+    "skill": "reading",
+    "type": "T/F/NG",
+    "aliases": ["True/False/Not Given", "True False Not Given"],
+    "name_vi": "Đúng / Sai / Không đề cập",
+    "rule_vi": "True khi bài đọc nói cùng ý (có thể diễn đạt khác từ); False khi bài nói ý ngược lại; Not Given khi bài không nói và cũng không ngụ ý điều đó. Quyết định chỉ bằng văn bản, không dùng hiểu biết cá nhân.",
+    "steps_vi": [
+      "Gạch chân từ khóa trong câu hỏi (danh từ, số, tên riêng, mốc thời gian).",
+      "Tìm từ khóa hoặc paraphrase của nó trong bài; đọc cả câu chứa bằng chứng.",
+      "So sánh ý: cùng nghĩa → True, opposite → False, không có thông tin → Not Given.",
+      "Kiểm tra lại mức độ: 'may' khác 'must', 'some' khác 'all'."
+    ],
+    "traps_vi": ["Tưởng paraphrase là khác ý", "Dùng kiến thức ngoài bài", "Chọn Not Given dù bài đã nói ngược lại"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_read_ynng",
+    "skill": "reading",
+    "type": "Yes/No/NG",
+    "aliases": ["Yes/No/Not Given", "Identifying writer's views"],
+    "name_vi": "Có / Không / Không đề cập (quan điểm tác giả)",
+    "rule_vi": "Khác T/F/NG ở chỗ câu hỏi nói về nhận định hoặc quan điểm của tác giả. Yes = tác giả khẳng định; No = tác giả phủ nhận; Not Given = tác giả không nêu quan điểm đó.",
+    "steps_vi": [
+      "Xác định câu hỏi đang hỏi ý kiến/niềm tin của ai (thường là tác giả).",
+      "Tìm các cụm biểu thị quan điểm: argue, suggest, believe, claim, seem, unlikely.",
+      "Đối chiếu chiều hướng của nhận định trong bài với câu hỏi.",
+      "Nếu bài chỉ nêu sự kiện mà không nêu đánh giá → Not Given."
+    ],
+    "traps_vi": ["Nhầm ý kiến của người được trích dẫn thành ý kiến tác giả", "Suy diễn quá mức từ một con số"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_read_mcq",
+    "skill": "reading",
+    "type": "Multiple Choice",
+    "aliases": ["multiple_choice"],
+    "name_vi": "Trắc nghiệm nhiều lựa chọn",
+    "rule_vi": "Chỉ một phương án đúng hoàn toàn; các phương án sai thường dùng từ giống bài nhưng sai nghĩa, sai phạm vi hoặc đảo ngược thông tin.",
+    "steps_vi": [
+      "Đọc kỹ đề bài (thường kèm số dòng/đoạn) và gạch chân từ khóa.",
+      "Tìm vị trí bằng chứng trong bài bằng paraphrase, không bằng từ y hệt.",
+      "Đọc từng phương án: loại phương án mâu thuẫn, rồi loại phương án chỉ đúng một phần.",
+      "Chọn phương án được bằng chứng hỗ trợ trọn vẹn; ghi số dòng."
+    ],
+    "traps_vi": ["Phương án lặp lại từ khóa nhưng sai ý", "Đọc nhầm câu hỏi phủ định (NOT/EXCEPT)", "Chọn ý đúng về mặt thực tế nhưng không có trong bài"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_read_headings",
+    "skill": "reading",
+    "type": "Matching Headings",
+    "aliases": ["matching_headings"],
+    "name_vi": "Chọn tiêu đề cho đoạn",
+    "rule_vi": "Tiêu đề phải phản ánh ý chính của cả đoạn, không phải một chi tiết nhỏ; số tiêu đề thường nhiều hơn số đoạn.",
+    "steps_vi": [
+      "Đọc lướt tất cả tiêu đề, gạch chân từ khóa và phân loại theo chủ đề.",
+      "Với mỗi đoạn, đọc câu đầu/câu cuối và các câu lặp ý để xác định chủ đề chung.",
+      "Chọn tiêu đề có phạm vi vừa đủ: không quá rộng, không quá hẹp.",
+      "Sau khi xong, đọc lại các đoạn còn nghi ngờ và loại dần tiêu đề đã dùng."
+    ],
+    "traps_vi": ["Chọn tiêu đề theo một ví dụ trong đoạn", "Bẫy 'while/however' chuyển ý giữa đoạn", "Nhầm tiêu đề có cùng từ nhưng khác ý"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_read_info",
+    "skill": "reading",
+    "type": "Matching Information",
+    "aliases": ["matching_information"],
+    "name_vi": "Ghép thông tin với đoạn",
+    "rule_vi": "Mỗi phát biểu là một chi tiết cụ thể (lý do, ví dụ, định nghĩa, kết quả) cần định vị đúng đoạn; một đoạn có thể chứa nhiều đáp án.",
+    "steps_vi": [
+      "Gạch chân tên riêng, số, năm, thuật ngữ trong từng phát biểu.",
+      "Quét từng đoạn theo thứ tự để tìm từ khóa hoặc paraphrase tương ứng.",
+      "Đọc câu chứa thông tin và câu liền kề để xác nhận đúng đoạn.",
+      "Ghi lại chữ cái đoạn ngay cạnh phát biểu để tránh nhầm khi làm câu sau."
+    ],
+    "traps_vi": ["Cùng một tên xuất hiện ở nhiều đoạn", "Thông tin bị diễn giải bằng từ khác", "Chọn đoạn có từ giống nhưng ý không khớp"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_read_features",
+    "skill": "reading",
+    "type": "Matching Features",
+    "aliases": ["matching_features"],
+    "name_vi": "Ghép đặc điểm với đối tượng",
+    "rule_vi": "Các phát biểu mô tả đặc điểm của người/đồ vật/tổ chức trong bài; mỗi đối tượng có thể được dùng nhiều lần hoặc không dùng lần nào.",
+    "steps_vi": [
+      "Liệt kê các đối tượng trước, đánh dấu tên viết tắt và đại từ thay thế (he, they, this company).",
+      "Đọc từng phát biểu và xác định từ khóa nhận dạng.",
+      "Quét bài để tìm đối tượng, rồi đọc kỹ câu mô tả đi kèm.",
+      "Đối chiếu hai chiều: đặc điểm đó có thực sự thuộc đối tượng này không."
+    ],
+    "traps_vi": ["Nhầm đại từ sau nhiều đối tượng", "Đặc điểm giống nhau giữa hai đối tượng", "Dùng lại đối tượng đã chọn mà không kiểm tra"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_read_endings",
+    "skill": "reading",
+    "type": "Matching Sentence Endings",
+    "aliases": ["matching_sentence_endings"],
+    "name_vi": "Nối vế câu còn thiếu",
+    "rule_vi": "Vế nối phải đúng ngữ pháp và đúng nghĩa với vế đầu; các vế sai thường ghép được về mặt ngữ pháp nhưng sai thông tin.",
+    "steps_vi": [
+      "Đọc vế đầu, xác định từ khóa và cấu trúc ngữ pháp cần có (danh từ, động từ, giới từ).",
+      "Loại các vế không khớp cấu trúc hoặc không khớp chủ ngữ.",
+      "Tìm bằng chứng trong bài cho nội dung của từng vế còn lại.",
+      "Đọc toàn câu sau khi nối để kiểm tra logic nhân-quả/thời gian."
+    ],
+    "traps_vi": ["Chọn theo cảm giác ngữ pháp", "Vế đúng ý nhưng sai thì/chiều", "Bỏ qua từ phủ định ở vế đầu"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_read_summary",
+    "skill": "reading",
+    "type": "Summary Completion",
+    "aliases": ["summary_completion"],
+    "name_vi": "Hoàn thành tóm tắt",
+    "rule_vi": "Điền tối đa số từ quy định (thường ONE/TWO WORDS), lấy nguyên từ có trong bài, không tự viết lại.",
+    "steps_vi": [
+      "Đọc toàn đoạn tóm tắt để nắm ngữ cảnh trước khi điền.",
+      "Đếm chỗ trống và ghi rõ giới hạn số từ.",
+      "Dự đoán loại từ cho mỗi chỗ (danh từ/động từ/tính từ) dựa vào ngữ pháp.",
+      "Tìm đoạn tương ứng bằng paraphrase, sau đó chép chính xác từ/b cụm từ trong bài."
+    ],
+    "traps_vi": ["Thay từ bằng đồng nghĩa của mình", "Vượt quá giới hạn số từ", "Lấy từ đúng nhưng sai hình thái (số nhiều/thì)"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_read_sentence",
+    "skill": "reading",
+    "type": "Sentence Completion",
+    "aliases": ["sentence_completion"],
+    "name_vi": "Hoàn thành câu",
+    "rule_vi": "Câu hoàn chỉnh phải đúng ngữ pháp và đúng thông tin bài đọc; đáp án thường là một từ hoặc cụm ngắn lấy nguyên từ bài.",
+    "steps_vi": [
+      "Gạch chân từ khóa trong câu và xác định vị trí cần điền.",
+      "Dự đoán từ loại: sau 'a/an' là danh từ số ít, sau 'to' là động từ nguyên mẫu.",
+      "Quét bài tìm paraphrase của từ khóa, đọc câu có bằng chứng.",
+      "Chép đáp án nguyên văn và đọc lại cả câu."
+    ],
+    "traps_vi": ["Điền từ có vẻ đúng nhưng không có trong bài", "Thêm mạo từ/thừa từ vượt giới hạn", "Nhầm đối tượng của hành động"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_read_note",
+    "skill": "reading",
+    "type": "Note Completion",
+    "aliases": ["note_completion"],
+    "name_vi": "Hoàn thành ghi chú",
+    "rule_vi": "Ghi chú là dạng rút gọn theo cấu trúc phân cấp; điền tối đa số từ quy định và giữ đúng trình tự thông tin trong bài.",
+    "steps_vi": [
+      "Đọc cấu trúc ghi chú (tiêu đề, mục con, ký hiệu) để biết trình tự.",
+      "Xác định phần bài tương ứng với từng nhóm ghi chú.",
+      "Dự đoán từ loại cho chỗ trống rồi tìm từ nguyên văn.",
+      "Kiểm tra số từ và chính tả theo bài."
+    ],
+    "traps_vi": ["Đảo thứ tự thông tin", "Tự thêm từ nối cho gọn câu", "Bỏ qua nhãn đơn vị ($, %, km)"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_read_table",
+    "skill": "reading",
+    "type": "Table Completion",
+    "aliases": ["table_completion"],
+    "name_vi": "Hoàn thành bảng",
+    "rule_vi": "Bảng sắp xếp thông tin theo hàng/cột; đáp án phải khớp cả tiêu đề cột lẫn tiêu đề hàng.",
+    "steps_vi": [
+      "Đọc tiêu đề hàng và cột để xác định loại thông tin cần điền.",
+      "Tìm trong bài đoạn chứa nhóm thông tin đó.",
+      "Đối chiếu hàng và cột cùng lúc để tránh lấy nhầm ô.",
+      "Chép từ nguyên văn, đếm số từ."
+    ],
+    "traps_vi": ["Nhầm cột năm/cột đơn vị", "Thông tin bị paraphrase", "Điền cả cụm dài hơn quy định"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_read_flow",
+    "skill": "reading",
+    "type": "Flow-chart Completion",
+    "aliases": ["Flowchart Completion", "flowchart_completion"],
+    "name_vi": "Hoàn thành sơ đồ quy trình",
+    "rule_vi": "Sơ đồ thể hiện trình tự thời gian hoặc nhân-quả; đáp án phải đúng thứ tự và đúng từ loại cho mỗi bước.",
+    "steps_vi": [
+      "Đọc toàn bộ sơ đồ để nắm chuỗi sự kiện.",
+      "Tìm từ/chuỗi trình tự trong bài (first, then, after, finally).",
+      "Xác định bước đang bị thiếu bằng preceding/following step.",
+      "Điền từ nguyên văn, giữ giới hạn số từ."
+    ],
+    "traps_vi": ["Đảo bước trước/sau", "Nhầm nguyên nhân và kết quả", "Tự dùng từ khác để 'cho mượt'"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_read_diagram",
+    "skill": "reading",
+    "type": "Diagram Label Completion",
+    "aliases": ["diagram_labeling"],
+    "name_vi": "Gắn nhãn cho sơ đồ/bản đồ",
+    "rule_vi": "Nhãn phải khớp đúng vị trí hoặc bộ phận được mô tả trong bài, theo chiều không gian do bài cho.",
+    "steps_vi": [
+      "Xác định điểm gốc và hướng (north/south, left/right, above/below).",
+      "Đọc mô tả từng bộ phận trong bài, gạch chân từ chỉ vị trí.",
+      "Đối chiếu với sơ đồ từng ô một, không đoán theo hình.",
+      "Chép nhãn nguyên văn, đếm số từ."
+    ],
+    "traps_vi": ["Nhầm trái/phải của người nói với người nhìn", "Dùng từ mô tả thay vì tên nhãn", "Bỏ qua thông tin về kích thước/số lượng"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_read_short",
+    "skill": "reading",
+    "type": "Short Answer",
+    "aliases": ["short_answer"],
+    "name_vi": "Trả lời ngắn",
+    "rule_vi": "Câu trả lời là từ/cụm từ có trong bài, thường giới hạn tối đa số từ; phải trả lời đúng câu hỏi (ai/cái gì/khi nào/tại sao).",
+    "steps_vi": [
+      "Xác định loại thông tin câu hỏi yêu cầu (danh từ, thời gian, lý do).",
+      "Tìm từ khóa trong bài bằng paraphrase.",
+      "Chép nguyên văn cụm trả lời, không thêm câu hoàn chỉnh.",
+      "Đếm từ và kiểm tra chính tả."
+    ],
+    "traps_vi": ["Thêm 'Because...' khi chỉ cần cụm danh từ", "Vượt quá giới hạn từ", "Trả lời bằng suy luận thay vì bằng chứng"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+
+  {
+    "id": "strat_list_mcq",
+    "skill": "listening",
+    "type": "multiple_choice",
+    "aliases": ["Multiple Choice"],
+    "name_vi": "Trắc nghiệm khi nghe",
+    "rule_vi": "Đáp án đúng được nghe rõ nghĩa; phương án gây nhiễu thường lặp lại từ bạn nghe được nhưng trong ngữ cảnh khác.",
+    "steps_vi": [
+      "Đọc câu hỏi và phương án trước khi audio bắt đầu; gạch chân từ khóa.",
+      "Nghe để bắt paraphrase của từ khóa, không chỉ chờ từ giống hệt.",
+      "Nghe đến cuối đoạn vì câu trả lời có thể được sửa lại ('actually...').",
+      "Loại phương án chỉ đúng một phần rồi chọn phương án khớp toàn bộ."
+    ],
+    "traps_vi": ["Chọn ngay khi nghe trúng một từ", "Bỏ qua câu sửa thông tin", "Đọc phương án quá chậm nên trễ nhịp audio"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_list_matching",
+    "skill": "listening",
+    "type": "matching",
+    "aliases": ["Matching"],
+    "name_vi": "Ghép thông tin khi nghe",
+    "rule_vi": "Các mục trong bài nghe có thể xuất hiện không theo thứ tự câu hỏi; cần theo dõi tên/đặc điểm và ghi nhanh.",
+    "steps_vi": [
+      "Đọc danh sách cần ghép trước, gạch chân tên riêng và đặc điểm phân biệt.",
+      "Nghe chủ động theo từng người/vật, ghi ký hiệu ngắn bên cạnh.",
+      "Dùng paraphrase để nhận ra đặc điểm được nói khác đi.",
+      "Sau khi nghe, đối chiếu lại các mục chưa chắc bằng ghi chú."
+    ],
+    "traps_vi": ["Nhầm người nói với người được nhắc tới", "Thứ tự xuất hiện khác thứ tự câu hỏi", "Dùng lại một mục đã chọn"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_list_map",
+    "skill": "listening",
+    "type": "map_labeling",
+    "aliases": ["Map Labelling", "map/diagram labelling"],
+    "name_vi": "Gắn nhãn bản đồ/sơ đồ",
+    "rule_vi": "Người nói dẫn đường từ một điểm gốc; đáp án là tên địa điểm đúng vị trí, không phải mô tả vị trí.",
+    "steps_vi": [
+      "Tìm điểm 'you are here' và xác định hướng trên bản đồ.",
+      "Nghe các chỉ dẫn: go straight, turn left/right, opposite, next to, on your left.",
+      "Vẽ đường đi bằng ngón tay hoặc bút theo từng bước, đánh số thứ tự.",
+      "Chép tên địa điểm nguyên văn, kiểm tra chính tả."
+    ],
+    "traps_vi": ["Nhầm trái/phải của người đi so với bản đồ", "Đổi hướng giữa chừng", "Nghe trúng tên nhưng sai ô"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_list_form",
+    "skill": "listening",
+    "type": "form_completion",
+    "aliases": ["Form Completion"],
+    "name_vi": "Điền vào biểu mẫu",
+    "rule_vi": "Thông tin thường là tên, số điện thoại, địa chỉ được đánh vần hoặc xác nhận lại; phải ghi đúng chính tả và chữ hoa.",
+    "steps_vi": [
+      "Đọc form trước: xác định ô cần tên, họ, số, ngày hay địa chỉ.",
+      "Nghe câu trả lời và phần đánh vần/đọc số (double, hyphen, oh = 0).",
+      "Chú ý câu sửa: 'sorry, make that...' là đáp án cuối cùng.",
+      "Viết hoa tên riêng, kiểm tra số từ tối đa."
+    ],
+    "traps_vi": ["Nhầm first name và surname", "Bỏ qua phần sửa lại", "Sai chính tả khi nghe đánh vần"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_list_note",
+    "skill": "listening",
+    "type": "note_completion",
+    "aliases": ["Note Completion"],
+    "name_vi": "Hoàn thành ghi chú khi nghe",
+    "rule_vi": "Ghi chú rút gọn theo trình tự bài nghe; điền tối đa số từ quy định bằng từ nghe được.",
+    "steps_vi": [
+      "Đọc ghi chú trước để biết chủ đề và thứ tự thông tin.",
+      "Dự đoán từ loại cho chỗ trống (danh từ/động từ/tính từ).",
+      "Nghe theo trình tự, bám paraphrase thay vì từ giống hệt.",
+      "Chép từ nghe được, đếm từ, giữ nguyên hình thái."
+    ],
+    "traps_vi": ["Trễ nhịp khi một câu trả lời bị bỏ qua", "Tự thêm mạo từ", "Nhầm số nhiều/số ít khi nghe"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_list_table",
+    "skill": "listening",
+    "type": "table_completion",
+    "aliases": ["Table Completion"],
+    "name_vi": "Hoàn thành bảng khi nghe",
+    "rule_vi": "Bảng đi theo trình tự bài nghe nhưng có thể đổi cột; phải khớp cả hàng lẫn cột đang nghe.",
+    "steps_vi": [
+      "Đọc tiêu đề cột và hàng trước khi nghe.",
+      "Theo dõi người nói bằng ngón tay trên ô tương ứng.",
+      "Nghe kỹ các cụm sửa đổi số liệu/thời gian.",
+      "Chép đáp án nguyên văn trong giới hạn từ."
+    ],
+    "traps_vi": ["Nhầm cột 'old' và 'new'", "Thay số bằng số gần đúng", "Điền nhầm ô khi người nói đổi thứ tự"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_list_flow",
+    "skill": "listening",
+    "type": "flowchart_completion",
+    "aliases": ["Flow-chart Completion", "Flowchart Completion"],
+    "name_vi": "Hoàn thành lưu đồ khi nghe",
+    "rule_vi": "Lưu đồ thể hiện chuỗi bước; tín hiệu trình tự trong audio quyết định vị trí điền.",
+    "steps_vi": [
+      "Đọc toàn bộ lưu đồ để nắm chuỗi trước khi nghe.",
+      "Nghe các từ trình tự: first, next, then, after that, finally.",
+      "Xác định bước bị thiếu nhờ bước trước và bước sau.",
+      "Điền từ nghe được, đếm từ."
+    ],
+    "traps_vi": ["Đảo bước", "Nhầm hành động và kết quả", "Bỏ qua câu nối làm thay đổi trình tự"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_list_summary",
+    "skill": "listening",
+    "type": "summary_completion",
+    "aliases": ["Summary Completion"],
+    "name_vi": "Hoàn thành tóm tắt khi nghe",
+    "rule_vi": "Tóm tắt dùng từ khác bài nghe nhưng giữ nguyên ý; đáp án là từ nghe được, không phải từ trong đề.",
+    "steps_vi": [
+      "Đọc tóm tắt để nắm ngữ cảnh và giới hạn số từ.",
+      "Dự đoán từ loại cho mỗi chỗ trống.",
+      "Nghe để nhận paraphrase, căn theo trình tự thông tin.",
+      "Chép chính xác từ nghe được và kiểm tra chính tả."
+    ],
+    "traps_vi": ["Chép từ trong đề thay vì từ audio", "Vượt quá số từ", "Nghe nhầm do phát âm nối âm"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_list_sentence",
+    "skill": "listening",
+    "type": "sentence_completion",
+    "aliases": ["Sentence Completion"],
+    "name_vi": "Hoàn thành câu khi nghe",
+    "rule_vi": "Câu hoàn chỉnh phải khớp ngữ pháp và nội dung audio; đáp án lấy nguyên văn từ audio.",
+    "steps_vi": [
+      "Gạch chân từ khóa và xác định chỗ cần điền.",
+      "Dự đoán từ loại nhờ cấu trúc câu.",
+      "Nghe đến câu có bằng chứng, chú ý câu sửa lại.",
+      "Đọc lại câu sau khi điền để kiểm tra nghĩa."
+    ],
+    "traps_vi": ["Điền từ đồng nghĩa của mình", "Sai thì/số nhiều", "Chọn thông tin nghe được sớm nhưng bị sửa sau"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_list_short",
+    "skill": "listening",
+    "type": "short_answer",
+    "aliases": ["Short Answer Questions"],
+    "name_vi": "Trả lời ngắn khi nghe",
+    "rule_vi": "Câu trả lời tối đa số từ quy định, lấy nguyên từ audio; không viết thành câu hoàn chỉnh.",
+    "steps_vi": [
+      "Đọc câu hỏi và xác định cần ai/cái gì/khi nào/bao nhiêu.",
+      "Nghe từ khóa và paraphrase tương ứng.",
+      "Ghi cụm ngắn nhất đúng yêu cầu, nghe câu sửa nếu có.",
+      "Đếm từ và kiểm tra chính tả/tên riêng."
+    ],
+    "traps_vi": ["Thêm từ thừa vượt giới hạn", "Nghe trúng số nhưng nhầm đơn vị", "Trả lời bằng suy luận"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+
+  {
+    "id": "strat_write_t1_academic",
+    "skill": "writing",
+    "type": "task1_academic",
+    "aliases": ["Task 1 Academic"],
+    "name_vi": "Task 1 Academic - mô tả dữ liệu/sơ đồ",
+    "rule_vi": "Viết tối thiểu 150 từ, gồm overview (xu hướng/khái quát chính) và các đặc điểm nổi bật có số liệu hỗ trợ; không nêu ý kiến cá nhân.",
+    "steps_vi": [
+      "Đọc yêu cầu và đơn vị dữ liệu; paraphrase câu đề trong introduction.",
+      "Viết overview riêng một câu/đoạn: xu hướng tổng hoặc điểm khác biệt lớn nhất.",
+      "Chọn 2-3 nhóm số liệu tiêu biểu, so sánh bằng hơn/kém, tăng/giảm, gấp đôi.",
+      "Dùng từ nối chỉ so sánh và tương phản; không liệt kê máy móc mọi con số.",
+      "Dành 2-3 phút kiểm tra số từ, thì hiện tại/quá khứ và chính tả."
+    ],
+    "variants": [
+      {"name_vi": "Line graph", "rule_vi": "Mô tả xu hướng theo thời gian; overview nêu chiều tăng/giảm chung và các điểm giao/cắt.", "steps_vi": ["Xác định trục thời gian và các đường", "Viết overview xu hướng tổng", "So sánh các đường tại các mốc chính", "Nêu điểm cao nhất/thấp nhất hoặc giao nhau"]},
+      {"name_vi": "Bar chart", "rule_vi": "So sánh các cột theo nhóm; overview nêu nhóm cao nhất/thấp nhất hoặc thay đổi lớn nhất.", "steps_vi": ["Đọc nhãn cột và đơn vị", "Nhóm các cột có điểm chung", "So sánh trong nhóm và giữa các nhóm", "Chỉ nêu số liệu tiêu biểu"]},
+      {"name_vi": "Pie chart", "rule_vi": "Mô tả tỷ trọng và sự thay đổi giữa các phần; overview nêu phần chiếm ưu thế.", "steps_vi": ["Đọc tiêu đề và năm của từng biểu đồ", "Xác định phần lớn nhất/nhỏ nhất", "So sánh tỷ trọng giữa các năm bằng phần trăm", "Gom các phần nhỏ thành nhóm nếu có"]},
+      {"name_vi": "Table", "rule_vi": "Bảng chứa nhiều ô; overview phải chọn xu hướng chính thay vì đọc từng ô.", "steps_vi": ["Đọc tiêu đề hàng/cột và đơn vị", "Tìm thay đổi lớn nhất hoặc giá trị cao nhất", "Nhóm các hàng có cùng chiều biến động", "So sánh có chọn lọc, có số liệu"]},
+      {"name_vi": "Process diagram", "rule_vi": "Mô tả trình tự các bước bằng bị động; overview nêu số giai đoạn và điểm bắt đầu/kết thúc.", "steps_vi": ["Đếm số bước và xác định đầu/cuối", "Dùng từ trình tự (first, subsequently, finally)", "Dùng cấu trúc bị động (is/are + V3)", "Nhóm các bước song song nếu có"]},
+      {"name_vi": "Map", "rule_vi": "So sánh hai bản đồ theo thời gian; overview nêu mức độ thay đổi tổng thể.", "steps_vi": ["Xác định điểm gốc và hướng", "Liệt kê công trình được thêm/xóa/thay đổi", "So sánh vị trí bằng ngôn ngữ không gian", "Không đưa ý kiến đánh giá"]},
+      {"name_vi": "Mixed charts", "rule_vi": "Khi có nhiều loại biểu đồ, overview phải nối được thông điệp chung giữa chúng.", "steps_vi": ["Đọc từng biểu đồ và đơn vị riêng", "Tìm điểm chung (cùng chủ đề/thời gian)", "Viết overview bao quát cả hai", "Tách đoạn thân cho từng biểu đồ"]}
+    ],
+    "traps_vi": ["Viết ý kiến cá nhân", "Thiếu overview", "Liệt kê số liệu không có so sánh"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_write_t1_general",
+    "skill": "writing",
+    "type": "task1_general",
+    "aliases": ["Task 1 General Training letter"],
+    "name_vi": "Task 1 General - thư",
+    "rule_vi": "Viết tối thiểu 150 từ, đúng 3 ý bullet, đúng mức độ trang trọng và đúng cấu trúc thư; không thêm ý ngoài đề.",
+    "steps_vi": [
+      "Xác định người nhận, mục đích và 3 bullet points.",
+      "Chọn mức độ trang trọng: formal / semi-formal / informal.",
+      "Mở đầu bằng cách chào phù hợp, nêu lý do viết thư.",
+      "Triển khai từng bullet thành một đoạn, thêm chi tiết cụ thể.",
+      "Kết thúc bằng câu chờ hồi âm và chữ ký phù hợp."
+    ],
+    "variants": [
+      {"name_vi": "Formal letter", "rule_vi": "Dùng 'Dear Sir/Madam', câu đầy đủ, không viết tắt, không dùng từ lóng.", "steps_vi": ["Chào trang trọng", "Nêu lý do rõ ràng", "Yêu cầu/lời cảm ơn lịch sự", "Ký tên đầy đủ"]},
+      {"name_vi": "Semi-formal letter", "rule_vi": "Giữ lịch sự nhưng tự nhiên; có thể dùng tên người nhận nếu đề cho.", "steps_vi": ["Chào bằng tên nếu có", "Nêu lý do thân thiện", "Giải thích các bullet", "Kết thúc ấm áp nhưng gọn"]},
+      {"name_vi": "Informal letter", "rule_vi": "Giọng văn thân mật, có thể viết tắt và dùng cụm suồng sã phù hợp bạn bè.", "steps_vi": ["Chào thân mật", "Hỏi thăm ngắn", "Kể chi tiết theo bullet", "Hẹn gặp/chờ phản hồi"]}
+    ],
+    "traps_vi": ["Sai mức độ trang trọng", "Thiếu một bullet", "Địa chỉ/ký tên không khớp loại thư"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_write_t2",
+    "skill": "writing",
+    "type": "task2",
+    "aliases": ["Task 2 Essay"],
+    "name_vi": "Task 2 - bài luận",
+    "rule_vi": "Viết tối thiểu 250 từ, trả lời đúng dạng đề, có luận điểm rõ ràng, ý được phát triển và liên kết; kết luận không đưa ý mới.",
+    "steps_vi": [
+      "Phân loại đề: agree/disagree, discuss both views, advantages/disadvantages, causes/solutions, two-part.",
+      "Paraphrase đề ở introduction rồi nêu rõ luận điểm/thesis của mình.",
+      "Mỗi thân bài một ý chính, có giải thích và ví dụ cụ thể.",
+      "Dùng từ nối để thể hiện quan hệ thực (nhượng bộ, nguyên nhân, kết quả).",
+      "Kết luận khẳng định lại luận điểm; dành 3 phút sửa lỗi lặp từ và chia động từ."
+    ],
+    "variants": [
+      {"name_vi": "Agree or disagree", "rule_vi": "Phải nêu mức độ đồng thuận ngay từ introduction và nhất quán đến kết luận.", "steps_vi": ["Chọn lập trường: hoàn toàn hoặc một phần", "Nêu 2 lý do ủng hộ lập trường", "Thêm câu nhượng bộ rồi phản biện", "Kết luận đúng lập trường đã chọn"]},
+      {"name_vi": "Discuss both views and give your opinion", "rule_vi": "Phải trình bày cả hai quan điểm trước khi nêu ý kiến cá nhân.", "steps_vi": ["Đoạn 1: quan điểm A + lý do", "Đoạn 2: quan điểm B + lý do", "Đoạn 3: ý kiến riêng kèm lý do", "Kết luận tổng hợp"]},
+      {"name_vi": "Advantages and disadvantages", "rule_vi": "Phải có cả hai mặt và nêu rõ nhận định cuối cùng của mình.", "steps_vi": ["Đoạn lợi ích với ví dụ", "Đoạn bất lợi với ví dụ", "Nêu đánh giá cân bằng", "Kết luận không thêm ý mới"]},
+      {"name_vi": "Causes and solutions", "rule_vi": "Phải trả lời cả hai câu hỏi; solutions phải khớp với causes đã nêu.", "steps_vi": ["Xác định 2 nguyên nhân", "Đề xuất giải pháp tương ứng", "Thêm ví dụ thực thi", "Kết luận ngắn gọn"]},
+      {"name_vi": "Two-part question", "rule_vi": "Gồm hai câu hỏi độc lập; cả hai phải được trả lời rõ ràng.", "steps_vi": ["Tách đề thành hai câu hỏi", "Trả lời câu 1 bằng giải thích/ví dụ", "Trả lời câu 2 bằng đánh giá", "Đảm bảo cân bằng độ dài hai phần"]}
+    ],
+    "traps_vi": ["Chỉ trả lời một nửa đề", "Luận điểm thay đổi giữa bài", "Ví dụ chung chung không cụ thể"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+
+  {
+    "id": "strat_speak_part1",
+    "skill": "speaking",
+    "type": "part1",
+    "aliases": ["1"],
+    "name_vi": "Speaking Part 1 - câu hỏi ngắn cá nhân",
+    "rule_vi": "Trả lời trực tiếp, tự nhiên, thêm lý do hoặc ví dụ ngắn; không nên chỉ nói một từ cũng không đọc kịch bản.",
+    "steps_vi": [
+      "Nghe đúng câu hỏi (hiện tại/quá khứ/khả năng).",
+      "Trả lời trực tiếp bằng 1 câu, sau đó thêm 1 lý do hoặc ví dụ.",
+      "Giữ độ dài 2-4 câu, dùng paraphrase cho từ lặp trong câu hỏi.",
+      "Dừng tự nhiên khi đã đủ ý; không kéo dài vô nghĩa."
+    ],
+    "traps_vi": ["Trả lời 'Yes/No' rồi im lặng", "Học thuộc câu mẫu", "Dùng thì sai với mốc thời gian trong câu hỏi"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_speak_part2",
+    "skill": "speaking",
+    "type": "part2",
+    "aliases": ["2"],
+    "name_vi": "Speaking Part 2 - nói theo cue card",
+    "rule_vi": "Có thời gian chuẩn bị, sau đó nói liên tục khoảng 1-2 phút; phải trả lời đủ các bullet trên thẻ.",
+    "steps_vi": [
+      "Trong thời gian chuẩn bị, ghi 3-4 từ khóa cho mỗi bullet (không viết cả câu).",
+      "Mở đầu bằng câu giới thiệu chủ đề, đi theo thứ tự bullet.",
+      "Phát triển mỗi bullet bằng một tình tiết cụ thể (ai, khi nào, kết quả).",
+      "Dùng từ nối để nói liền mạch; nếu hết ý sớm, thêm cảm nghĩ/câu chuyện liên quan."
+    ],
+    "traps_vi": ["Đọc kịch bản", "Bỏ sót một bullet", "Im lặng quá lâu giữa các ý"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "strat_speak_part3",
+    "skill": "speaking",
+    "type": "part3",
+    "aliases": ["3"],
+    "name_vi": "Speaking Part 3 - thảo luận mở rộng",
+    "rule_vi": "Câu hỏi mang tính trừu tượng/xã hội; cần nêu quan điểm, giải thích, ví dụ và thừa nhận mặt trái khi phù hợp.",
+    "steps_vi": [
+      "Xác định câu hỏi đang hỏi nguyên nhân, hệ quả, giải pháp hay so sánh.",
+      "Nêu câu chủ đề (topic sentence) rồi giải thích bằng lý do và ví dụ.",
+      "Thêm câu nhượng bộ ('That may be true, but...') để thể hiện chiều sâu.",
+      "Kết thúc bằng nhận định ngắn, không lan man."
+    ],
+    "traps_vi": ["Chuyển sang chuyện cá nhân quá nhiều", "Trả lời quá ngắn", "Không giải thích tại sao"],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  }
+]

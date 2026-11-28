@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface: 248 250 252;
+  --panel: 255 255 255;
+  --ink: 15 23 42;
+  --muted: 71 85 105;
+  --line: 226 232 240;
+  color-scheme: light;
+}
+
+.dark {
+  --surface: 15 23 42;
+  --panel: 30 41 59;
+  --ink: 226 232 240;
+  --muted: 148 163 184;
+  --line: 51 65 85;
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-surface text-ink antialiased;
+}
+
+:focus-visible {
+  @apply outline-none ring-2 ring-brand ring-offset-2 ring-offset-surface;
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-line bg-panel p-5 shadow-card;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-line bg-panel px-4 py-2 text-sm font-semibold text-ink transition-colors hover:bg-surface disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-brand px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-brand-dark disabled:cursor-not-allowed disabled:opacity-50 dark:text-slate-950;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-3 py-2 text-sm font-semibold text-muted transition-colors hover:bg-surface hover:text-ink;
+  }
+
+  .input {
+    @apply w-full rounded-lg border border-line bg-panel px-3 py-2 text-sm text-ink placeholder:text-muted/70;
+  }
+
+  .label {
+    @apply mb-1 block text-sm font-medium text-ink;
+  }
+
+  .badge {
+    @apply inline-flex items-center rounded-full border border-line px-2.5 py-0.5 text-xs font-medium text-muted;
+  }
+
+  .notice {
+    @apply rounded-lg border border-amber-300 bg-amber-50 p-4 text-sm leading-relaxed text-amber-900 dark:border-amber-700 dark:bg-amber-950/40 dark:text-amber-100;
+  }
+
+  .notice-info {
+    @apply rounded-lg border border-teal-300 bg-teal-50 p-4 text-sm leading-relaxed text-teal-900 dark:border-teal-700 dark:bg-teal-950/40 dark:text-teal-100;
+  }
+
+  .section-title {
+    @apply mb-3 text-lg font-bold tracking-tight text-ink;
+  }
+
+  .muted {
+    @apply text-sm text-muted;
+  }
+
+  .link {
+    @apply font-semibold text-brand underline underline-offset-2 hover:text-brand-dark dark:text-brand-soft;
+  }
+
+  .chip {
+    @apply inline-flex items-center rounded-md bg-surface px-2 py-1 text-xs font-medium text-muted dark:bg-slate-800;
+  }
+}
+
+.prose-compact p {
+  @apply mb-3 leading-relaxed;
+}
+
+.prose-compact ul {
+  @apply mb-3 list-disc space-y-1 pl-5;
+}

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "exam_001",
+    "title": "IELTS 6 Master - Original Mock Exam 1",
+    "format": "academic",
+    "duration_minutes": 170,
+    "sections": [
+      {
+        "name": "Listening",
+        "question_ids": [],
+        "source_exercise_ids": ["listen_001", "listen_002", "listen_003", "listen_004"]
+      },
+      {
+        "name": "Reading",
+        "question_ids": [],
+        "source_exercise_ids": ["read_001", "read_002", "read_003"]
+      },
+      {
+        "name": "Writing",
+        "question_ids": ["write_001", "write_011"],
+        "source_exercise_ids": []
+      },
+      {
+        "name": "Speaking",
+        "question_ids": ["speak_001", "speak_007", "speak_013"],
+        "source_exercise_ids": []
+      }
+    ],
+    "notes_vi": "Đây là bài mô phỏng luyện tập không chính thức do hệ thống tự tạo, không phải đề IELTS thật. Kết quả chỉ mang tính tham khảo để luyện tập. / This is an unofficial practice simulation, not a real IELTS paper."
+  },
+  {
+    "id": "exam_002",
+    "title": "IELTS 6 Master - Original Mock Exam 2",
+    "format": "general",
+    "duration_minutes": 170,
+    "sections": [
+      {
+        "name": "Listening",
+        "question_ids": [],
+        "source_exercise_ids": ["listen_001", "listen_002", "listen_003", "listen_004"]
+      },
+      {
+        "name": "Reading",
+        "question_ids": [],
+        "source_exercise_ids": ["read_001", "read_002", "read_003", "read_004", "read_005"]
+      },
+      {
+        "name": "Writing",
+        "question_ids": ["write_010", "write_012"],
+        "source_exercise_ids": []
+      },
+      {
+        "name": "Speaking",
+        "question_ids": ["speak_002", "speak_008", "speak_014"],
+        "source_exercise_ids": []
+      }
+    ],
+    "notes_vi": "Đây là bài mô phỏng luyện tập không chính thức do hệ thống tự tạo, không phải đề IELTS thật. Thời gian và cấu trúc chỉ mang tính luyện tập, không thay thế bài thi chính thức. / This is an unofficial practice simulation, not a real IELTS paper."
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "cue_001",
+    "topic": "A useful skill you learned",
+    "prompt": "Describe a useful skill you learned outside school or university. You should say: what the skill is, how you learned it, why you decided to learn it, and explain how this skill is useful to you now.",
+    "bullet_points": [
+      "What the skill is",
+      "How you learned it",
+      "Why you decided to learn it",
+      "How this skill is useful to you now"
+    ],
+    "preparation_seconds": 60,
+    "speaking_seconds": 120
+  },
+  {
+    "id": "cue_002",
+    "topic": "A place that helps you relax",
+    "prompt": "Describe a place where you go to relax. You should say: where it is, how often you go there, what you usually do there, and explain why it helps you relax.",
+    "bullet_points": [
+      "Where it is",
+      "How often you go there",
+      "What you usually do there",
+      "Why it helps you relax"
+    ],
+    "preparation_seconds": 60,
+    "speaking_seconds": 120
+  },
+  {
+    "id": "cue_003",
+    "topic": "A time you helped someone",
+    "prompt": "Describe a time when you helped someone. You should say: who you helped, what the situation was, what you did to help, and explain how you felt after helping that person.",
+    "bullet_points": [
+      "Who you helped",
+      "What the situation was",
+      "What you did to help",
+      "How you felt after helping that person"
+    ],
+    "preparation_seconds": 60,
+    "speaking_seconds": 120
+  },
+  {
+    "id": "cue_004",
+    "topic": "A book or article that influenced you",
+    "prompt": "Describe a book or article that influenced your thinking. You should say: what it was, when you read it, what it was about, and explain how it changed the way you think or behave.",
+    "bullet_points": [
+      "What it was",
+      "When you read it",
+      "What it was about",
+      "How it changed the way you think or behave"
+    ],
+    "preparation_seconds": 60,
+    "speaking_seconds": 120
+  },
+  {
+    "id": "cue_005",
+    "topic": "A local event you enjoyed",
+    "prompt": "Describe a local event you enjoyed attending. You should say: what the event was, where and when it happened, who you went with, and explain why you enjoyed it.",
+    "bullet_points": [
+      "What the event was",
+      "Where and when it happened",
+      "Who you went with",
+      "Why you enjoyed it"
+    ],
+    "preparation_seconds": 60,
+    "speaking_seconds": 120
+  },
+  {
+    "id": "cue_006",
+    "topic": "A goal you want to achieve",
+    "prompt": "Describe an important goal you want to achieve in the future. You should say: what the goal is, when you decided to work toward it, what you need to do to achieve it, and explain why this goal is important to you.",
+    "bullet_points": [
+      "What the goal is",
+      "When you decided to work toward it",
+      "What you need to do to achieve it",
+      "Why this goal is important to you"
+    ],
+    "preparation_seconds": 60,
+    "speaking_seconds": 120
+  }
+]

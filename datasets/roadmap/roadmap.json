@@ -1,0 +1,287 @@
+[
+  {
+    "stage": 1,
+    "title": "Foundation",
+    "objectives": [
+      "Build core grammar and vocabulary for everyday and familiar IELTS topics.",
+      "Understand basic question types in listening and reading through guided practice.",
+      "Produce simple, clear sentences for speaking and writing tasks.",
+      "Develop study habits, error awareness, and realistic goal setting."
+    ],
+    "lessons": [
+      {
+        "id": "lesson_001",
+        "title": "Core Grammar for Clear Sentences",
+        "description": "Review basic tenses, subject-verb agreement, and sentence structure for accurate communication.",
+        "skills": ["grammar", "writing", "speaking"]
+      },
+      {
+        "id": "lesson_002",
+        "title": "Essential Vocabulary by Topic",
+        "description": "Learn high-frequency IELTS topic vocabulary with collocations and common usage patterns.",
+        "skills": ["vocabulary", "reading", "speaking"]
+      },
+      {
+        "id": "lesson_003",
+        "title": "Listening and Reading Basics",
+        "description": "Practice identifying keywords, main ideas, and simple factual details in short texts and transcripts.",
+        "skills": ["listening", "reading"]
+      },
+      {
+        "id": "lesson_004",
+        "title": "Simple Speaking and Writing Responses",
+        "description": "Build confidence answering familiar questions and writing short, organized responses.",
+        "skills": ["speaking", "writing", "fluency"]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "ex_fnd_001",
+        "title": "Grammar accuracy drill: tenses and agreement",
+        "type": "grammar"
+      },
+      {
+        "id": "ex_fnd_002",
+        "title": "Vocabulary matching and collocation practice",
+        "type": "vocabulary"
+      },
+      {
+        "id": "ex_fnd_003",
+        "title": "Short reading comprehension with evidence",
+        "type": "reading"
+      },
+      {
+        "id": "ex_fnd_004",
+        "title": "Guided speaking response: familiar topics",
+        "type": "speaking"
+      }
+    ],
+    "assessment_criteria": [
+      "Can produce mostly understandable sentences with basic grammatical control.",
+      "Can recognize common vocabulary and use it in simple contexts.",
+      "Can identify main ideas and explicit details in short reading/listening tasks.",
+      "Can respond to familiar prompts with relevant ideas, even if limited."
+    ],
+    "completion_requirements": [
+      "Complete at least 3 of 4 foundation lessons.",
+      "Score at least 60% on foundation grammar and vocabulary exercises.",
+      "Submit at least 1 writing response and 1 speaking response for feedback.",
+      "Review diagnostic weaknesses and set a weekly study plan."
+    ],
+    "estimated_hours": 24
+  },
+  {
+    "stage": 2,
+    "title": "Intermediate",
+    "objectives": [
+      "Develop control of complex sentence forms and common IELTS grammar patterns.",
+      "Expand topic vocabulary and paraphrasing ability for reading and listening.",
+      "Write clearer paragraphs with basic organization and task relevance.",
+      "Speak with greater coherence, giving reasons and simple examples."
+    ],
+    "lessons": [
+      {
+        "id": "lesson_005",
+        "title": "Complex Sentences and Linking",
+        "description": "Practice conditionals, relative clauses, and linking devices to improve clarity and range.",
+        "skills": ["grammar", "writing", "speaking"]
+      },
+      {
+        "id": "lesson_006",
+        "title": "Paraphrase and Vocabulary in Context",
+        "description": "Learn to recognize and use paraphrases across reading, listening, and writing tasks.",
+        "skills": ["vocabulary", "reading", "listening"]
+      },
+      {
+        "id": "lesson_007",
+        "title": "Paragraph Development for Writing",
+        "description": "Organize ideas into paragraphs with topic sentences, support, and simple conclusions.",
+        "skills": ["writing"]
+      },
+      {
+        "id": "lesson_008",
+        "title": "Speaking with Reasons and Examples",
+        "description": "Extend answers using explanations, examples, and clearer sequencing.",
+        "skills": ["speaking", "fluency", "pronunciation"]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "ex_int_001",
+        "title": "Error correction: grammar and sentence structure",
+        "type": "grammar"
+      },
+      {
+        "id": "ex_int_002",
+        "title": "Paraphrase identification in reading passages",
+        "type": "reading"
+      },
+      {
+        "id": "ex_int_003",
+        "title": "Timed Task 2 paragraph writing",
+        "type": "writing"
+      },
+      {
+        "id": "ex_int_004",
+        "title": "Part 1 and Part 3 speaking practice",
+        "type": "speaking"
+      }
+    ],
+    "assessment_criteria": [
+      "Uses a mix of simple and complex structures with improving accuracy.",
+      "Can paraphrase familiar ideas and select relevant vocabulary.",
+      "Writes responses with clearer organization and relevant support.",
+      "Speaks with understandable flow and can develop answers beyond short replies."
+    ],
+    "completion_requirements": [
+      "Complete all intermediate lessons or approved equivalents.",
+      "Score at least 65% on intermediate reading/grammar exercises.",
+      "Submit 2 writing tasks and 2 speaking responses with feedback review.",
+      "Demonstrate improvement on at least two diagnostic weakness areas."
+    ],
+    "estimated_hours": 32
+  },
+  {
+    "stage": 3,
+    "title": "IELTS Skill Development",
+    "objectives": [
+      "Apply IELTS task strategies across Listening, Reading, Writing, and Speaking.",
+      "Manage time and instructions carefully in task-based practice.",
+      "Improve accuracy, coherence, and lexical range under exam-like conditions.",
+      "Use feedback and error logs to target recurring weaknesses."
+    ],
+    "lessons": [
+      {
+        "id": "lesson_009",
+        "title": "Listening Strategies and Distractors",
+        "description": "Practice predicting answers, tracking signposts, and avoiding common distractors.",
+        "skills": ["listening"]
+      },
+      {
+        "id": "lesson_010",
+        "title": "Reading Question-Type Strategies",
+        "description": "Develop techniques for matching, completion, and True/False/Not Given style tasks.",
+        "skills": ["reading", "vocabulary"]
+      },
+      {
+        "id": "lesson_011",
+        "title": "Writing Task 1 and Task 2 Structure",
+        "description": "Practice task analysis, overview/position statements, and supporting paragraph development.",
+        "skills": ["writing", "grammar", "vocabulary"]
+      },
+      {
+        "id": "lesson_012",
+        "title": "Speaking Parts 1-3 Performance",
+        "description": "Build fluency, coherence, and lexical control across all speaking parts.",
+        "skills": ["speaking", "fluency", "pronunciation", "vocabulary"]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "ex_skill_001",
+        "title": "Timed listening section practice",
+        "type": "listening"
+      },
+      {
+        "id": "ex_skill_002",
+        "title": "Timed reading passage with mixed question types",
+        "type": "reading"
+      },
+      {
+        "id": "ex_skill_003",
+        "title": "Full Writing Task 1 response with feedback",
+        "type": "writing"
+      },
+      {
+        "id": "ex_skill_004",
+        "title": "Full Speaking mock with follow-up questions",
+        "type": "speaking"
+      }
+    ],
+    "assessment_criteria": [
+      "Can follow IELTS-style instructions and manage time across tasks.",
+      "Can justify answers with evidence or clear reasoning where appropriate.",
+      "Shows improved control of coherence, vocabulary, and grammar in production tasks.",
+      "Can identify and correct recurring personal error patterns."
+    ],
+    "completion_requirements": [
+      "Complete all skill-development lessons.",
+      "Complete at least 4 timed practice exercises across different skills.",
+      "Submit at least 2 Writing and 2 Speaking tasks and review feedback.",
+      "Maintain an error log with evidence of correction on repeated mistake types."
+    ],
+    "estimated_hours": 40
+  },
+  {
+    "stage": 4,
+    "title": "Band 6.0 Preparation",
+    "objectives": [
+      "Consolidate test-day strategies and pacing for full IELTS-style practice.",
+      "Refine writing and speaking responses toward clear, adequately developed communication.",
+      "Reduce frequent errors and improve consistency across skills.",
+      "Use mock exam feedback to make a realistic final preparation plan.",
+      "Understand that completing this stage or roadmap does not guarantee an IELTS Band 6.0 score; actual results depend on test-day performance and official assessment."
+    ],
+    "lessons": [
+      {
+        "id": "lesson_013",
+        "title": "Full Mock Exam Strategy",
+        "description": "Practice pacing, section transitions, and answer checking under realistic timing.",
+        "skills": ["listening", "reading", "writing", "speaking"]
+      },
+      {
+        "id": "lesson_014",
+        "title": "Writing Refinement for Band 6.0 Targets",
+        "description": "Focus on task response, paragraph clarity, grammar control, and lexical appropriateness.",
+        "skills": ["writing", "grammar", "vocabulary"]
+      },
+      {
+        "id": "lesson_015",
+        "title": "Speaking Confidence and Coherence",
+        "description": "Develop clearer extended answers, better self-correction, and more natural delivery.",
+        "skills": ["speaking", "fluency", "pronunciation"]
+      },
+      {
+        "id": "lesson_016",
+        "title": "Final Review and Personal Action Plan",
+        "description": "Use mock results and error patterns to prioritize final-week practice actions.",
+        "skills": ["listening", "reading", "writing", "speaking"]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "ex_b60_001",
+        "title": "Full listening-reading timed set",
+        "type": "mock_practice"
+      },
+      {
+        "id": "ex_b60_002",
+        "title": "Task 1 and Task 2 timed writing set",
+        "type": "writing"
+      },
+      {
+        "id": "ex_b60_003",
+        "title": "Complete speaking simulation",
+        "type": "speaking"
+      },
+      {
+        "id": "ex_b60_004",
+        "title": "Targeted error-correction review",
+        "type": "review"
+      }
+    ],
+    "assessment_criteria": [
+      "Demonstrates consistent task completion across IELTS-style practice activities.",
+      "Communicates ideas clearly with adequate development and manageable errors.",
+      "Shows awareness of timing, instructions, and personal error patterns.",
+      "Uses feedback to make targeted improvements before test day."
+    ],
+    "completion_requirements": [
+      "Complete all Band 6.0 Preparation lessons.",
+      "Complete at least 2 full mock exams or equivalent full-skill simulations.",
+      "Review feedback and correct major repeated errors in writing and speaking.",
+      "Create a final 1-2 week study plan based on mock results."
+    ],
+    "estimated_hours": 36
+  }
+]

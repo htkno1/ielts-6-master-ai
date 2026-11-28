@@ -1,0 +1,144 @@
+[
+  {
+    "id": "write_001",
+    "task_type": "task1_academic",
+    "format": "academic",
+    "title": "Household Internet Access by Region",
+    "prompt": "The chart below shows the percentage of households with internet access in four regions between 2010 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "data_description": "Line graph (textual data). X-axis: years 2010, 2015, 2020, 2025. Y-axis: percentage of households with internet access (0-100%). Region A: 2010=35%, 2015=52%, 2020=74%, 2025=91%. Region B: 2010=20%, 2015=38%, 2020=60%, 2025=79%. Region C: 2010=55%, 2015=63%, 2020=70%, 2025=76%. Region D: 2010=12%, 2015=25%, 2020=45%, 2025=68%. No image is required; the data above is the complete source for the task.",
+    "min_words": 150,
+    "instructions_vi": "Viết ít nhất 150 từ. Tóm tắt các đặc điểm chính và so sánh khi phù hợp. Đề bài sử dụng mô tả dữ liệu dạng chữ (không cần hình ảnh); hãy dựa trên dữ liệu đã cho."
+  },
+  {
+    "id": "write_002",
+    "task_type": "task1_academic",
+    "format": "academic",
+    "title": "Public Library Visits by Purpose",
+    "prompt": "The chart below shows the number of public library visits per week by purpose in one city in 2015 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "data_description": "Bar chart (textual data). Categories and weekly visits (thousands): Borrowing books - 2015: 42, 2025: 28; Studying/quiet work - 2015: 18, 2025: 35; Using computers - 2015: 25, 2025: 20; Community events - 2015: 8, 2025: 22; Children's activities - 2015: 12, 2025: 19. No image is required; the data above is the complete source for the task.",
+    "min_words": 150,
+    "instructions_vi": "Viết ít nhất 150 từ. Nêu đặc điểm nổi bật, so sánh số liệu giữa 2015 và 2025. Đề bài dùng dữ liệu chữ, không cần hình ảnh."
+  },
+  {
+    "id": "write_003",
+    "task_type": "task1_academic",
+    "format": "academic",
+    "title": "City Energy Consumption Sources",
+    "prompt": "The charts below show the proportion of energy consumption by source in Greenford City in 2005 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "data_description": "Two pie charts (textual data). Greenford City energy consumption shares: 2005 - Coal 40%, Natural gas 30%, Hydropower 15%, Wind 5%, Solar 2%, Other 8%. 2025 - Coal 12%, Natural gas 24%, Hydropower 18%, Wind 23%, Solar 17%, Other 6%. No image is required; the data above is the complete source for the task.",
+    "min_words": 150,
+    "instructions_vi": "Viết ít nhất 150 từ. So sánh tỷ trọng các nguồn năng lượng năm 2005 và 2025. Đề bài dùng dữ liệu chữ, không cần hình ảnh."
+  },
+  {
+    "id": "write_004",
+    "task_type": "task1_academic",
+    "format": "academic",
+    "title": "International Student Enrolment by Faculty",
+    "prompt": "The table below shows international student enrolment in five faculties at Northvale University in 2020 and 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "data_description": "Table (textual data). Columns: Faculty, 2020 enrolment, 2024 enrolment, % change. Business: 320, 410, +28%. Engineering: 280, 360, +29%. Health Sciences: 150, 245, +63%. Arts: 210, 190, -10%. Computer Science: 180, 395, +119%. No image is required; the data above is the complete source for the task.",
+    "min_words": 150,
+    "instructions_vi": "Viết ít nhất 150 từ. Chọn lọc và báo cáo các đặc điểm chính, so sánh giữa các khoa và hai năm. Đề bài dùng dữ liệu chữ, không cần hình ảnh."
+  },
+  {
+    "id": "write_005",
+    "task_type": "task1_academic",
+    "format": "academic",
+    "title": "Recycled Paper Production Process",
+    "prompt": "The diagram below shows the process of producing recycled paper from used paper. Summarise the information by selecting and reporting the main features.",
+    "data_description": "Process diagram (textual description). Step 1: Used paper is collected from homes and offices. Step 2: Paper is sorted to remove non-paper materials. Step 3: Sorted paper is shredded into small pieces. Step 4: Shredded paper is mixed with water and chemicals in a pulping tank to create slurry. Step 5: The slurry is filtered to remove ink, staples, and glue. Step 6: Clean pulp is pressed and dried into thin sheets. Step 7: Sheets are rolled, cut, and packaged as recycled paper products. No image is required; the process description above is the complete source for the task.",
+    "min_words": 150,
+    "instructions_vi": "Viết ít nhất 150 từ. Mô tả các bước chính của quy trình theo trình tự logic. Đề bài dùng mô tả quy trình dạng chữ, không cần hình ảnh."
+  },
+  {
+    "id": "write_006",
+    "task_type": "task1_academic",
+    "format": "academic",
+    "title": "Riverside Park Redevelopment",
+    "prompt": "The maps below show Riverside Park in 2010 and after redevelopment in 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "data_description": "Two maps (textual description). Riverside Park 2010: rectangular park with a central fountain, four benches around the fountain, a small car park in the northwest corner, a narrow gravel path from south entrance to fountain, grass areas on both sides, and old toilets in the southeast corner. Riverside Park 2025: fountain replaced by an open lawn with a children's playground; six benches placed along new paved paths; car park expanded and moved to west side with bicycle parking; a cafe added near the south entrance; old toilets replaced by a modern facility next to the cafe; a walking loop path circles the park; trees planted along the east boundary. No image is required; the map descriptions above are the complete source for the task.",
+    "min_words": 150,
+    "instructions_vi": "Viết ít nhất 150 từ. Mô tả những thay đổi chính giữa năm 2010 và 2025. Đề bài dùng mô tả bản đồ dạng chữ, không cần hình ảnh."
+  },
+  {
+    "id": "write_007",
+    "task_type": "task1_academic",
+    "format": "academic",
+    "title": "Coffee Shop Sales and Customer Ratings",
+    "prompt": "The charts below show monthly sales revenue and average customer satisfaction ratings for three coffee shops in the first half of 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+    "data_description": "Mixed charts (textual data). Bar chart - Monthly sales revenue (thousand USD): January: Bean House 45, Oak Cafe 38, River Brew 30. February: Bean House 47, Oak Cafe 40, River Brew 33. March: Bean House 50, Oak Cafe 42, River Brew 39. April: Bean House 48, Oak Cafe 46, River Brew 44. May: Bean House 52, Oak Cafe 49, River Brew 50. June: Bean House 55, Oak Cafe 53, River Brew 57. Line chart - Average customer satisfaction rating (out of 5): January: Bean House 4.2, Oak Cafe 4.0, River Brew 3.8. February: Bean House 4.2, Oak Cafe 4.1, River Brew 3.9. March: Bean House 4.3, Oak Cafe 4.1, River Brew 4.0. April: Bean House 4.3, Oak Cafe 4.2, River Brew 4.2. May: Bean House 4.4, Oak Cafe 4.3, River Brew 4.4. June: Bean House 4.4, Oak Cafe 4.4, River Brew 4.6. No image is required; the data above is the complete source for the task.",
+    "min_words": 150,
+    "instructions_vi": "Viết ít nhất 150 từ. Tóm tắt cả doanh thu và điểm hài lòng, so sánh xu hướng giữa ba quán. Đề bài dùng dữ liệu chữ, không cần hình ảnh."
+  },
+  {
+    "id": "write_008",
+    "task_type": "task1_general",
+    "format": "general",
+    "title": "Formal Letter to a Local Council",
+    "prompt": "You recently noticed that the street lighting near your apartment building is not working properly, making the area unsafe at night. Write a letter to your local council. In your letter, describe the problem, explain how it affects residents, and suggest what the council should do.",
+    "min_words": 150,
+    "instructions_vi": "Viết thư trang trọng tối thiểu 150 từ. Nêu rõ vấn đề, ảnh hưởng đến cư dân, và đề xuất hành động cụ thể cho hội đồng địa phương."
+  },
+  {
+    "id": "write_009",
+    "task_type": "task1_general",
+    "format": "general",
+    "title": "Semi-formal Letter to a Course Coordinator",
+    "prompt": "You are taking an evening English course at a community centre, but you will miss several classes because of a temporary work assignment in another city. Write a letter to the course coordinator. In your letter, explain your situation, ask about possible ways to catch up on missed lessons, and request any support the centre can provide.",
+    "min_words": 150,
+    "instructions_vi": "Viết thư bán trang trọng tối thiểu 150 từ. Giải thích tình huống, hỏi cách học bù, và đề nghị hỗ trợ phù hợp. Giữ giọng lịch sự, rõ ràng."
+  },
+  {
+    "id": "write_010",
+    "task_type": "task1_general",
+    "format": "general",
+    "title": "Informal Letter to a Friend",
+    "prompt": "A friend from another country is planning to visit your city for the first time next month. Write a letter to your friend. In your letter, suggest the best time to visit and places to see, explain how to get around the city, and offer to help during the visit.",
+    "min_words": 150,
+    "instructions_vi": "Viết thư thân mật tối thiểu 150 từ. Gợi ý thời gian, địa điểm, cách di chuyển, và thể hiện sự sẵn sàng giúp đỡ. Giọng tự nhiên, thân thiện."
+  },
+  {
+    "id": "write_011",
+    "task_type": "task2",
+    "format": "academic",
+    "title": "Remote Work and City Life",
+    "prompt": "Some people believe that the growth of remote work improves the quality of life in large cities, while others think it creates new economic and social problems. To what extent do you agree or disagree?",
+    "min_words": 250,
+    "instructions_vi": "Viết bài luận Task 2 tối thiểu 250 từ. Nêu rõ mức độ đồng ý/không đồng ý, lập luận có ví dụ cụ thể, và kết luận rõ ràng."
+  },
+  {
+    "id": "write_012",
+    "task_type": "task2",
+    "format": "academic",
+    "title": "Public Funding for Arts and Science",
+    "prompt": "Some people think governments should spend more money on science and technology, while others believe arts and culture deserve equal funding. Discuss both views and give your own opinion.",
+    "min_words": 250,
+    "instructions_vi": "Viết bài luận Task 2 tối thiểu 250 từ. Thảo luận cả hai quan điểm và nêu ý kiến của bạn, có lập luận và ví dụ."
+  },
+  {
+    "id": "write_013",
+    "task_type": "task2",
+    "format": "academic",
+    "title": "Online Learning in Higher Education",
+    "prompt": "Many universities now offer a large number of online courses. What are the advantages and disadvantages of this trend for students and universities?",
+    "min_words": 250,
+    "instructions_vi": "Viết bài luận Task 2 tối thiểu 250 từ. Phân tích cả ưu điểm và nhược điểm đối với sinh viên và trường đại học, có ví dụ minh họa."
+  },
+  {
+    "id": "write_014",
+    "task_type": "task2",
+    "format": "academic",
+    "title": "Reducing Food Waste in Cities",
+    "prompt": "Food waste is becoming a serious problem in many cities around the world. What are the main causes of this problem, and what measures can individuals and governments take to reduce it?",
+    "min_words": 250,
+    "instructions_vi": "Viết bài luận Task 2 tối thiểu 250 từ. Trình bày nguyên nhân chính và giải pháp từ cá nhân và chính phủ, có ví dụ cụ thể."
+  },
+  {
+    "id": "write_015",
+    "task_type": "task2",
+    "format": "academic",
+    "title": "Smartphones and Young People",
+    "prompt": "In many countries, young people spend a large amount of time using smartphones every day. Why is this happening, and is it a positive or negative development?",
+    "min_words": 250,
+    "instructions_vi": "Viết bài luận Task 2 tối thiểu 250 từ. Trả lời cả hai phần: lý do và đánh giá đây là xu hướng tích cực hay tiêu cực, có lập luận rõ ràng."
+  }
+]

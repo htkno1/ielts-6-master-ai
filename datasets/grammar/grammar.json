@@ -1,0 +1,230 @@
+[
+{
+  "id": "gram_001",
+  "title": "Tenses: present, past and future in context",
+  "topic": "tenses",
+  "explanation_en": "Use the present simple for facts and habits, the present continuous for actions happening now or around now, and the present perfect for past events with a present result. Use the past simple for finished time periods (yesterday, in 2010) and the future with will for decisions made at the moment of speaking. IELTS candidates often overuse the present continuous with state verbs such as know, believe and belong.",
+  "explanation_vi": "Dùng hiện tại đơn cho sự thật và thói quen, hiện tại tiếp diễn cho hành động đang diễn ra, và hiện tại hoàn thành cho sự kiện trong quá khứ có kết quả ở hiện tại. Quá khứ đơn đi với mốc thời gian đã kết thúc (yesterday, in 2010). Will dùng cho quyết định đưa ra ngay lúc nói. Tránh dùng tiếp diễn với động từ trạng thái như know, believe, belong.",
+  "examples": [
+    "The library opens at 8 a.m. and closes at 6 p.m. (habit / fact)",
+    "I am comparing two sources at the moment. (action in progress)",
+    "The council has introduced a new recycling scheme. (past action, present result)",
+    "The scheme started in March 2019. (finished time)"
+  ],
+  "exercises": [
+    {"id": "gram_001_ex1", "type": "fill_blank", "prompt": "Since 2018, the number of cyclists in the city ___ increased by thirty percent. (use present perfect)", "answer": "has", "explanation_vi": "Cụm 'Since 2018' chỉ khoảng thời gian bắt đầu trong quá khứ và kéo đến hiện tại, nên dùng hiện tại hoàn thành: 'has increased'. Chủ ngữ 'the number' là số ít nên dùng 'has'."},
+    {"id": "gram_001_ex2", "type": "multiple_choice", "prompt": "I ___ the report now; I can send it to you after lunch.", "options": ["am finishing", "finish", "finished", "have finished"], "answer": "am finishing", "explanation_vi": "Từ 'now' chỉ hành động đang diễn ra, nên dùng hiện tại tiếp diễn 'am finishing'. Các phương án còn lại không diễn tả hành động đang tiến hành."},
+    {"id": "gram_001_ex3", "type": "fill_blank", "prompt": "When the manager arrived, the meeting ___ already started. (use past perfect)", "answer": "had", "explanation_vi": "Hành động 'started' xảy ra trước hành động 'arrived' trong quá khứ, nên dùng quá khứ hoàn thành 'had started'."}
+  ],
+  "difficulty_level": "intermediate"
+},
+{
+  "id": "gram_002",
+  "title": "Subject-verb agreement",
+  "topic": "subject_verb_agreement",
+  "explanation_en": "A singular subject takes a singular verb and a plural subject takes a plural verb. Phrases between the subject and verb, such as 'as well as' or 'together with', do not change agreement: the verb agrees with the first subject. With 'each' and 'every', use a singular verb. Collective nouns such as 'team' and 'committee' usually take a singular verb in British English when acting as one unit.",
+  "explanation_vi": "Chủ ngữ số ít đi với động từ số ít, chủ ngữ số nhiều đi với động từ số nhiều. Các cụm xen vào như 'as well as', 'together with' không làm thay đổi sự hòa hợp: động từ hòa hợp với chủ ngữ đầu tiên. 'Each' và 'every' luôn dùng động từ số ít. Danh từ tập hợp như 'team', 'committee' thường dùng động từ số ít trong tiếng Anh-Anh.",
+  "examples": [
+    "The results are published online. (plural subject)",
+    "The quality of the samples is unsatisfactory. (subject is 'quality')",
+    "The manager, as well as the assistants, was invited. (agrees with 'manager')",
+    "Each student receives a feedback sheet."
+  ],
+  "exercises": [
+    {"id": "gram_002_ex1", "type": "multiple_choice", "prompt": "The data from the survey ___ surprising. (Treat 'data' as plural, as in academic writing.)", "options": ["is", "are", "were being", "have"], "answer": "are", "explanation_vi": "Trong ngữ cảnh học thuật, 'data' thường được coi là số nhiều, nên dùng 'are'. Chủ ngữ thật là 'data'; cụm 'from the survey' chỉ bổ nghĩa."},
+    {"id": "gram_002_ex2", "type": "fill_blank", "prompt": "Neither of the answers ___ correct. (use a singular verb)", "answer": "is", "explanation_vi": "'Neither of + danh từ số nhiều' dùng động từ số ít, nên điền 'is'."},
+    {"id": "gram_002_ex3", "type": "fill_blank", "prompt": "The committee ___ decided to postpone the vote. (British English, singular)", "answer": "has", "explanation_vi": "'Committee' là danh từ tập hợp được xem như một đơn vị trong tiếng Anh-Anh, nên dùng 'has decided'."}
+  ],
+  "difficulty_level": "intermediate"
+},
+{
+  "id": "gram_003",
+  "title": "Articles: a, an, the and zero article",
+  "topic": "articles",
+  "explanation_en": "Use 'a/an' with a singular countable noun mentioned for the first time, and 'the' when both speaker and listener know which thing is meant or when it is mentioned again. Use 'the' with unique things and with superlatives. Use zero article with plural countable nouns and uncountable nouns when speaking generally: 'Water is essential.'",
+  "explanation_vi": "Dùng 'a/an' với danh từ đếm được số ít khi nhắc lần đầu; dùng 'the' khi cả người nói và người nghe đều biết đối tượng nào, hoặc khi nhắc lại. Dùng 'the' với danh từ duy nhất và cấu trúc so sánh cao nhất (the most, the best). Không dùng mạo từ với danh từ số nhiều hoặc không đếm được khi nói chung: 'Water is essential.'",
+  "examples": [
+    "I bought a notebook. The notebook is blue.",
+    "The sun rises in the east.",
+    "Electricity is expensive in rural areas. (general, uncountable)",
+    "She is the best candidate for the role."
+  ],
+  "exercises": [
+    {"id": "gram_003_ex1", "type": "fill_blank", "prompt": "I need ___ hour to finish the task. (a or an?)", "answer": "an", "explanation_vi": "Dù viết là 'hour', âm /aʊ/ ở đầu là nguyên âm nên dùng 'an'. Quy tắc dựa trên âm, không dựa trên chữ cái."},
+    {"id": "gram_003_ex2", "type": "multiple_choice", "prompt": "___ water is essential for ___ humans.", "options": ["The; the", "Zero article; zero article", "A; the", "The; a"], "answer": "Zero article; zero article", "explanation_vi": "Cả 'water' (không đếm được) và 'humans' (số nhiều đếm được) đều được nói ở nghĩa tổng quát nên không dùng mạo từ."},
+    {"id": "gram_003_ex3", "type": "fill_blank", "prompt": "We stayed at a hotel near the station. ___ hotel was very quiet.", "answer": "The", "explanation_vi": "Danh từ 'hotel' được nhắc lại lần thứ hai nên dùng 'the'. Viết hoa 'The' vì đứng đầu câu."}
+  ],
+  "difficulty_level": "foundation"
+},
+{
+  "id": "gram_004",
+  "title": "Prepositions of time, place and purpose",
+  "topic": "prepositions",
+  "explanation_en": "Use 'in' for months, years, seasons and general parts of the day; 'on' for days and dates; 'at' for clock times and precise points. For place, use 'in' for enclosed spaces and cities, 'on' for surfaces and streets, and 'at' for a specific point or address. Use 'for' to show purpose and 'by' to show a method or a deadline.",
+  "explanation_vi": "Dùng 'in' cho tháng, năm, mùa và buổi trong ngày nói chung; 'on' cho ngày và ngày tháng cụ thể; 'at' cho giờ và điểm thời gian chính xác. Về nơi chốn, 'in' cho không gian kín và thành phố, 'on' cho bề mặt và đường phố, 'at' cho một điểm hoặc địa chỉ cụ thể. 'For' chỉ mục đích, 'by' chỉ phương thức hoặc hạn chót.",
+  "examples": [
+    "The conference opens on 5 June at 9 a.m.",
+    "She lives in Hanoi, on Nguyen Du Street.",
+    "This tool is for measuring air quality.",
+    "Submit the form by Friday."
+  ],
+  "exercises": [
+    {"id": "gram_004_ex1", "type": "fill_blank", "prompt": "The results will be published ___ Monday morning.", "answer": "on", "explanation_vi": "Khi có tên ngày cụ thể (Monday), dùng 'on', ngay cả khi đi kèm 'morning'."},
+    {"id": "gram_004_ex2", "type": "multiple_choice", "prompt": "The new bridge was built ___ reducing congestion.", "options": ["for", "by", "in", "on"], "answer": "for", "explanation_vi": "'For + V-ing' chỉ mục đích xây dựng cây cầu. 'By' chỉ cách thức, không phù hợp với mục đích ở đây."},
+    {"id": "gram_004_ex3", "type": "fill_blank", "prompt": "The laboratory is ___ the second floor of the science building.", "answer": "on", "explanation_vi": "Dùng 'on' với tầng lầu: 'on the second floor'."}
+  ],
+  "difficulty_level": "foundation"
+},
+{
+  "id": "gram_005",
+  "title": "Relative clauses: defining and non-defining",
+  "topic": "relative_clauses",
+  "explanation_en": "A defining relative clause identifies which person or thing is meant and has no commas: 'The student who won the prize...'. A non-defining clause adds extra information about something already identified and is set off with commas: 'My tutor, who lives nearby, ...'. Use 'which' for things, 'who' for people and 'whose' for possession. In defining clauses, 'that' can replace 'who' or 'which'.",
+  "explanation_vi": "Mệnh đề quan hệ xác định dùng để xác định danh từ, không có dấu phẩy: 'The student who won the prize...'. Mệnh đề quan hệ không xác định thêm thông tin và phải đặt trong dấu phẩy: 'My tutor, who lives nearby, ...'. Dùng 'which' cho sự vật, 'who' cho con người, 'whose' cho sở hữu. Trong mệnh đề xác định, 'that' có thể thay 'who/which'.",
+  "examples": [
+    "The book that I borrowed is overdue.",
+    "Ms Tran, who teaches statistics, is on leave.",
+    "The researcher whose data were questioned replied publicly.",
+    "The only option that remains is to postpone."
+  ],
+  "exercises": [
+    {"id": "gram_005_ex1", "type": "multiple_choice", "prompt": "The survey, ___ was conducted online, received 400 responses.", "options": ["that", "which", "who", "what"], "answer": "which", "explanation_vi": "Có dấu phẩy nên đây là mệnh đề không xác định; 'that' không được dùng trong loại này, và 'survey' là sự vật nên dùng 'which'."},
+    {"id": "gram_005_ex2", "type": "fill_blank", "prompt": "The woman ___ car was stolen reported it to the police.", "answer": "whose", "explanation_vi": "Cần quan hệ từ chỉ sở hữu ('car' thuộc về the woman) nên điền 'whose'."},
+    {"id": "gram_005_ex3", "type": "fill_blank", "prompt": "The article ___ I mentioned yesterday is available online.", "answer": "that", "explanation_vi": "Mệnh đề xác định không có dấu phẩy và 'that' có thể thay 'which' khi làm tân ngữ; 'that' là đáp án tự nhiên nhất."}
+  ],
+  "difficulty_level": "intermediate"
+},
+{
+  "id": "gram_006",
+  "title": "Conditionals: zero, first, second and third",
+  "topic": "conditionals",
+  "explanation_en": "Use the zero conditional (if + present, present) for general truths. Use the first conditional (if + present, will + verb) for possible future results. Use the second conditional (if + past, would + verb) for hypothetical present situations. Use the third conditional (if + past perfect, would have + past participle) for imagined past results. In first conditionals, do not put 'will' in the if-clause.",
+  "explanation_vi": "Câu điều kiện loại 0 (if + hiện tại, hiện tại) nói sự thật tổng quát. Loại 1 (if + hiện tại, will + động từ) nói kết quả có thể xảy ra tương lai. Loại 2 (if + quá khứ, would + động từ) nói tình huống giả định hiện tại. Loại 3 (if + quá khứ hoàn thành, would have + phân từ quá khứ) nói kết quả giả định trong quá khứ. Ở loại 1, không dùng 'will' trong mệnh đề if.",
+  "examples": [
+    "If you heat water, it boils. (zero)",
+    "If it rains, the match will be cancelled. (first)",
+    "If I had more time, I would join the course. (second)",
+    "If she had applied, she would have been accepted. (third)"
+  ],
+  "exercises": [
+    {"id": "gram_006_ex1", "type": "multiple_choice", "prompt": "If the company ___ the price, more customers would buy the product.", "options": ["lowers", "lowered", "will lower", "has lowered"], "answer": "lowered", "explanation_vi": "Mệnh đề chính là 'would buy' nên đây là điều kiện loại 2; mệnh đề if dùng quá khứ đơn 'lowered'."},
+    {"id": "gram_006_ex2", "type": "fill_blank", "prompt": "If you ___ your passport, you cannot board the flight. (general rule)", "answer": "lose", "explanation_vi": "Đây là điều kiện loại 0 nói quy tắc chung: 'If you lose..., you cannot...'. Dùng hiện tại đơn ở cả hai vế."},
+    {"id": "gram_006_ex3", "type": "fill_blank", "prompt": "If they had left earlier, they ___ missed the train. (third conditional, negative)", "answer": "wouldn't", "explanation_vi": "Điều kiện loại 3, vế chính phủ định: 'wouldn't have missed'. Vì 'missed' đã có trong câu nên chỉ cần điền 'wouldn't'."}
+  ],
+  "difficulty_level": "intermediate"
+},
+{
+  "id": "gram_007",
+  "title": "Passive voice in academic writing",
+  "topic": "passive_voice",
+  "explanation_en": "Use the passive (be + past participle) when the action or its result is more important than who did it, which is common in academic and scientific writing. The object of the active sentence becomes the subject: 'Researchers measured the temperature' becomes 'The temperature was measured.' The by-phrase is optional and is usually omitted when the agent is obvious or unknown.",
+  "explanation_vi": "Dùng câu bị động (be + phân từ quá khứ) khi hành động hoặc kết quả quan trọng hơn người thực hiện, rất phổ biến trong văn viết học thuật. Tân ngữ của câu chủ động trở thành chủ ngữ: 'Researchers measured the temperature' → 'The temperature was measured.' Cụm 'by ...' có thể lược bỏ khi người thực hiện rõ ràng hoặc không quan trọng.",
+  "examples": [
+    "The samples were collected in June.",
+    "The results are shown in Figure 2.",
+    "A new method has been developed by the research team.",
+    "The data will be analysed next week."
+  ],
+  "exercises": [
+    {"id": "gram_007_ex1", "type": "fill_blank", "prompt": "The survey ___ conducted in three rural schools last year. (past simple passive)", "answer": "was", "explanation_vi": "'Survey' là chủ ngữ chịu tác động và mốc 'last year' là quá khứ, nên dùng 'was conducted'."},
+    {"id": "gram_007_ex2", "type": "multiple_choice", "prompt": "The findings ___ in the journal next month.", "options": ["will publish", "will be published", "are publishing", "have published"], "answer": "will be published", "explanation_vi": "'Findings' không tự xuất bản mà được xuất bản, và thời gian 'next month' là tương lai, nên dùng 'will be published'."},
+    {"id": "gram_007_ex3", "type": "fill_blank", "prompt": "Active: Engineers designed the bridge in 2010. Passive: The bridge ___ in 2010.", "answer": "was designed", "explanation_vi": "Tân ngữ 'the bridge' làm chủ ngữ, động từ quá khứ 'designed' chuyển thành 'was designed'."}
+  ],
+  "difficulty_level": "intermediate"
+},
+{
+  "id": "gram_008",
+  "title": "Modal verbs for obligation, ability and deduction",
+  "topic": "modal_verbs",
+  "explanation_en": "Modal verbs are followed by the bare infinitive and do not take -s in the third person. 'Must' shows strong obligation; 'should' gives advice; 'might/may/could' show possibility; 'can' shows ability. For past deduction use 'must have + past participle'. To express a past obligation that was not fulfilled, use 'should have + past participle'.",
+  "explanation_vi": "Động từ khuyết thiếu (modal) đi ngay sau động từ nguyên mẫu không 'to' và không thêm -s ở ngôi thứ ba. 'Must' chỉ nghĩa vụ mạnh, 'should' chỉ lời khuyên, 'might/may/could' chỉ khả năng, 'can' chỉ năng lực. Suy luận quá khứ dùng 'must have + phân từ quá khứ'; nghĩa vụ quá khứ không thực hiện dùng 'should have + phân từ quá khứ'.",
+  "examples": [
+    "You must submit the form by 5 p.m.",
+    "Students should check the criteria before writing.",
+    "The delay might be caused by roadworks.",
+    "He must have forgotten the appointment."
+  ],
+  "exercises": [
+    {"id": "gram_008_ex1", "type": "fill_blank", "prompt": "The lights are off; they ___ have left already. (strong past deduction)", "answer": "must", "explanation_vi": "Dựa vào bằng chứng 'lights are off', người nói suy luận chắc chắn ở quá khứ: 'must have left'."},
+    {"id": "gram_008_ex2", "type": "multiple_choice", "prompt": "You ___ wear a helmet on this site; it is the law.", "options": ["should", "must", "might", "can"], "answer": "must", "explanation_vi": "Cụm 'it is the law' chỉ nghĩa vụ bắt buộc, nên dùng 'must'. 'Should' chỉ khuyên nhủ, không đủ mạnh."},
+    {"id": "gram_008_ex3", "type": "fill_blank", "prompt": "She ___ have reviewed the instructions; her answer is incomplete. (past advice / regret)", "answer": "should", "explanation_vi": "Diễn tả lẽ ra đã làm mà không làm: 'should have reviewed'. Đây là lời phê phán nhẹ nhàng, không phải suy luận chắc chắn."}
+  ],
+  "difficulty_level": "intermediate"
+},
+{
+  "id": "gram_009",
+  "title": "Complex sentences: subordinate clauses",
+  "topic": "complex_sentences",
+  "explanation_en": "A complex sentence contains one main clause and at least one subordinate clause introduced by a subordinator such as although, because, while, unless or since. A subordinate clause at the beginning is followed by a comma: 'Although it rained, the match continued.' 'Although' and 'but' are not used together to join the same two ideas.",
+  "explanation_vi": "Câu phức gồm một mệnh đề chính và ít nhất một mệnh đề phụ do liên từ phụ thuộc như although, because, while, unless, since dẫn đầu. Nếu mệnh đề phụ đứng đầu câu thì có dấu phẩy: 'Although it rained, the match continued.' Không dùng đồng thời 'although' và 'but' cho cùng một ý.",
+  "examples": [
+    "Although the fee increased, enrolment remained high.",
+    "Because the road was closed, buses took a longer route.",
+    "While the method is cheap, it is not very accurate.",
+    "Unless the data are checked, the conclusion is unreliable."
+  ],
+  "exercises": [
+    {"id": "gram_009_ex1", "type": "multiple_choice", "prompt": "___ the task was difficult, the team finished on time.", "options": ["Although", "Despite of", "However", "Even"], "answer": "Although", "explanation_vi": "Cần liên từ dẫn mệnh đề phụ có chủ ngữ và động từ: 'Although the task was difficult'. 'Despite of' sai (phải là 'Despite'), 'However' không nối trực tiếp theo cách này."},
+    {"id": "gram_009_ex2", "type": "fill_blank", "prompt": "___ the results were unexpected, they were not dismissed. (start with a concessive subordinator; one word)", "answer": "Although", "explanation_vi": "Mệnh đề thứ nhất nhượng bộ ('results were unexpected') nhưng mệnh đề chính phủ định kỳ vọng đó, nên dùng 'Although'."},
+    {"id": "gram_009_ex3", "type": "fill_blank", "prompt": "You will not pass the interview ___ you prepare thoroughly. (unless / if)", "answer": "unless", "explanation_vi": "Câu có sẵn phủ định 'will not', nên dùng 'unless' (= if not). 'If you do not prepare' cũng đúng về nghĩa nhưng đề yêu cầu một từ."}
+  ],
+  "difficulty_level": "intermediate"
+},
+{
+  "id": "gram_010",
+  "title": "Linking devices and cohesion",
+  "topic": "linking_devices",
+  "explanation_en": "Linking devices show the relationship between ideas: addition (moreover, in addition), contrast (however, whereas), cause and result (therefore, consequently) and concession (nevertheless). Use a comma after sentence adverbs such as 'However' and 'Moreover'. 'Despite' and 'in spite of' are followed by a noun or V-ing, not a finite clause; 'although' is followed by a clause.",
+  "explanation_vi": "Từ nối thể hiện mối quan hệ giữa các ý: bổ sung (moreover, in addition), đối lập (however, whereas), nguyên nhân-kết quả (therefore, consequently), nhượng bộ (nevertheless). Sau trợ từ câu như 'However', 'Moreover' thường có dấu phẩy. 'Despite'/'in spite of' đi với danh từ hoặc V-ing, không đi với mệnh đề có chủ ngữ + động từ; 'although' đi với mệnh đề.",
+  "examples": [
+    "The scheme was costly. However, it reduced waiting times.",
+    "Public transport is affordable; in contrast, taxi fares are high.",
+    "The roads were icy; therefore, the buses were delayed.",
+    "Despite the rain, the festival went ahead."
+  ],
+  "exercises": [
+    {"id": "gram_010_ex1", "type": "multiple_choice", "prompt": "The first method is inexpensive. ___, it is not very reliable.", "options": ["Therefore", "However", "Moreover", "In addition"], "answer": "However", "explanation_vi": "Vế hai phản ánh ý thứ nhất (rẻ nhưng không đáng tin), nên dùng từ nối đối lập 'However'."},
+    {"id": "gram_010_ex2", "type": "fill_blank", "prompt": "___ the heavy rain, the match continued. (use a preposition, not a clause)", "answer": "Despite", "explanation_vi": "Sau chỗ trống là cụm danh từ 'the heavy rain', nên dùng giới từ 'Despite'. Không viết 'Despite of'."},
+    {"id": "gram_010_ex3", "type": "fill_blank", "prompt": "Demand increased sharply; ___, prices remained stable. (concessive linker with a comma)", "answer": "nevertheless", "explanation_vi": "'Nevertheless' chỉ nhượng bộ: dù cầu tăng mạnh nhưng giá vẫn ổn định. Đứng giữa câu sau dấu chấm phẩy nên viết thường và đặt dấu phẩy sau từ này."}
+  ],
+  "difficulty_level": "intermediate"
+},
+{
+  "id": "gram_011",
+  "title": "Comparatives and superlatives",
+  "topic": "comparatives",
+  "explanation_en": "Use the comparative (-er / more + adjective) with 'than' to compare two things. Use 'the + superlative' for three or more things. Use 'as + adjective + as' for equality. Modifiers such as 'much', 'far' and 'slightly' can strengthen or soften a comparison: 'much more effective than'. Avoid double comparatives such as 'more better'.",
+  "explanation_vi": "Dùng so sánh hơn (-er / more + tính từ) kèm 'than' khi so sánh hai đối tượng. Dùng 'the + tính từ cao nhất' khi so sánh từ ba đối tượng trở lên. Dùng 'as + tính từ + as' khi so sánh ngang bằng. Các từ như 'much', 'far', 'slightly' làm mạnh hoặc nhẹ hơn so sánh: 'much more effective than'. Tránh lỗi 'more better'.",
+  "examples": [
+    "Train travel is cheaper than flying.",
+    "This is the most reliable source available.",
+    "The new system is as fast as the old one.",
+    "The second method is far more accurate than the first."
+  ],
+  "exercises": [
+    {"id": "gram_011_ex1", "type": "fill_blank", "prompt": "Cycling is ___ than driving in crowded cities. (healthy)", "answer": "healthier", "explanation_vi": "Tính từ ngắn 'healthy' chuyển thành 'healthier' khi so sánh hơn, đi với 'than'."},
+    {"id": "gram_011_ex2", "type": "multiple_choice", "prompt": "This is ___ solution we have considered.", "options": ["more good", "the best", "best", "the better"], "answer": "the best", "explanation_vi": "So sánh với tất cả các phương án đã xem xét (bao hồm nhiều hơn hai) nên dùng cấu trúc 'the best'."},
+    {"id": "gram_011_ex3", "type": "fill_blank", "prompt": "The new software is not ___ secure as the old version. (as / so)", "answer": "as", "explanation_vi": "Cấu trúc so sánh ngang bằng phủ định: 'not as + adjective + as'. 'So ... as' cũng có thể dùng trong phủ định nhưng đáp án mong đợi ở đây là 'as'."}
+  ],
+  "difficulty_level": "foundation"
+},
+{
+  "id": "gram_012",
+  "title": "Sentence structures: simple, compound and complex",
+  "topic": "sentence_structures",
+  "explanation_en": "A simple sentence has one independent clause with a subject and a verb. A compound sentence joins two independent clauses with a coordinating conjunction (for, and, nor, but, or, yet, so), usually preceded by a comma. Good IELTS writing mixes sentence lengths; a long sentence must still contain complete clauses and correct punctuation. A fragment lacks a main verb or a subject and should be avoided.",
+  "explanation_vi": "Câu đơn có một mệnh đề độc lập gồm chủ ngữ và động từ. Câu ghép nối hai mệnh đề độc lập bằng liên từ phối hợp (for, and, nor, but, or, yet, so), thường có dấu phẩy trước liên từ. Bài viết IELTS tốt nên đan xen câu dài ngắn; câu dài vẫn phải chứa mệnh đề hoàn chỉnh và dấu câu đúng. Tránh câu thiếu chủ ngữ hoặc thiếu động từ (fragment).",
+  "examples": [
+    "The scheme failed. (simple)",
+    "The scheme was cheap, but it was unpopular. (compound)",
+    "Although the scheme was cheap, it was unpopular. (complex)",
+    "The council introduced the scheme; residents welcomed it. (linked by a semicolon)"
+  ],
+  "exercises": [
+    {"id": "gram_012_ex1", "type": "multiple_choice", "prompt": "Which sentence is correctly punctuated?", "options": ["The scheme was cheap but it was unpopular.", "The scheme was cheap, but it was unpopular.", "The scheme was cheap, but, it was unpopular.", "The scheme was cheap but, it was unpopular."], "answer": "The scheme was cheap, but it was unpopular.", "explanation_vi": "Khi nối hai mệnh đề độc lập bằng 'but', đặt dấu phẩy trước 'but' và không đặt dấu phẩy sau nó."},
+    {"id": "gram_012_ex2", "type": "fill_blank", "prompt": "The council introduced the scheme; ___ residents welcomed it. (add a coordinating conjunction)", "answer": "and", "explanation_vi": "Dấu chấm phẩy nối hai mệnh đề độc lập; thêm 'and' tạo thành câu ghép rõ ràng: 'the scheme; and residents welcomed it'."},
+    {"id": "gram_012_ex3", "type": "fill_blank", "prompt": "Because the funding was withdrawn. (This is a fragment.) Add a main clause to complete the idea: 'Because the funding was withdrawn, ___.' Use the subject 'the project' and verb 'stopped'.", "answer": "the project stopped", "explanation_vi": "Mệnh đề 'Because the funding was withdrawn' là mệnh đề phụ, chưa phải câu hoàn chỉnh. Thêm mệnh đề chính 'the project stopped' thì câu có đầy đủ chủ ngữ và động từ."}
+  ],
+  "difficulty_level": "intermediate"
+}
+]

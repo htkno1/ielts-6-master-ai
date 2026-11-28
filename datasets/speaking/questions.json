@@ -1,0 +1,218 @@
+[
+  {
+    "id": "speak_001",
+    "part": 1,
+    "topic": "Hometown",
+    "question": "Where is your hometown, and what is it known for?",
+    "followups": [
+      "Has your hometown changed much in recent years?",
+      "What do you like most about living there?",
+      "Would you recommend your hometown to visitors? Why or why not?"
+    ],
+    "vocabulary_hints": ["neighborhood", "local specialty", "pace of life", "community"]
+  },
+  {
+    "id": "speak_002",
+    "part": 1,
+    "topic": "Daily routine",
+    "question": "What does a typical weekday morning look like for you?",
+    "followups": [
+      "Is your morning routine different on weekends?",
+      "What part of your morning do you enjoy most?",
+      "Would you like to change anything about your routine?"
+    ],
+    "vocabulary_hints": ["commute", "habit", "productive", "schedule"]
+  },
+  {
+    "id": "speak_003",
+    "part": 1,
+    "topic": "Reading",
+    "question": "Do you prefer reading printed books or digital content?",
+    "followups": [
+      "What kind of things do you usually read?",
+      "When do you find time to read?",
+      "Did you read more when you were younger?"
+    ],
+    "vocabulary_hints": ["e-book", "concentrate", "fiction", "article"]
+  },
+  {
+    "id": "speak_004",
+    "part": 1,
+    "topic": "Music",
+    "question": "What kind of music do you usually listen to?",
+    "followups": [
+      "Do you listen to music while working or studying?",
+      "Has your taste in music changed over time?",
+      "Would you like to learn to play a musical instrument?"
+    ],
+    "vocabulary_hints": ["genre", "playlist", "relaxing", "live performance"]
+  },
+  {
+    "id": "speak_005",
+    "part": 1,
+    "topic": "Technology",
+    "question": "Which app or website do you use most often in your daily life?",
+    "followups": [
+      "How does it help you?",
+      "Do you think you spend too much time on it?",
+      "What would you do if you could not use it for a week?"
+    ],
+    "vocabulary_hints": ["convenient", "notifications", "user-friendly", "rely on"]
+  },
+  {
+    "id": "speak_006",
+    "part": 1,
+    "topic": "Outdoor activities",
+    "question": "Do you enjoy spending time outdoors?",
+    "followups": [
+      "What outdoor activities are popular in your area?",
+      "Do you prefer being outdoors alone or with other people?",
+      "How does the weather affect your plans?"
+    ],
+    "vocabulary_hints": ["fresh air", "recreational", "scenery", "unpredictable"]
+  },
+  {
+    "id": "speak_007",
+    "part": 2,
+    "topic": "A useful skill you learned",
+    "question": "Describe a useful skill you learned outside school or university.",
+    "followups": [
+      "Do you think practical skills are as important as academic knowledge?",
+      "How can adults find time to learn new skills?",
+      "What skill would you like to learn next?"
+    ],
+    "vocabulary_hints": ["self-taught", "practice", "confidence", "real-world application"]
+  },
+  {
+    "id": "speak_008",
+    "part": 2,
+    "topic": "A place that helps you relax",
+    "question": "Describe a place where you go to relax.",
+    "followups": [
+      "Why do people need places to relax in busy cities?",
+      "Can a place be relaxing for one person but stressful for another?",
+      "How has technology changed the way people relax?"
+    ],
+    "vocabulary_hints": ["peaceful", "atmosphere", "unwind", "escape"]
+  },
+  {
+    "id": "speak_009",
+    "part": 2,
+    "topic": "A time you helped someone",
+    "question": "Describe a time when you helped someone.",
+    "followups": [
+      "Do people help others more in small towns or big cities?",
+      "Should children be taught to volunteer?",
+      "What kinds of help are most valuable in everyday life?"
+    ],
+    "vocabulary_hints": ["support", "grateful", "responsibility", "make a difference"]
+  },
+  {
+    "id": "speak_010",
+    "part": 2,
+    "topic": "A book or article that influenced you",
+    "question": "Describe a book or article that influenced your thinking.",
+    "followups": [
+      "Do people still read long-form articles carefully?",
+      "Can social media posts influence people as much as books?",
+      "How can readers judge whether information is reliable?"
+    ],
+    "vocabulary_hints": ["perspective", "insightful", "critical thinking", "memorable"]
+  },
+  {
+    "id": "speak_011",
+    "part": 2,
+    "topic": "A local event you enjoyed",
+    "question": "Describe a local event you enjoyed attending.",
+    "followups": [
+      "What makes a community event successful?",
+      "Should local governments fund cultural events?",
+      "Do large events bring more benefits or problems to a city?"
+    ],
+    "vocabulary_hints": ["atmosphere", "crowd", "organize", "memorable experience"]
+  },
+  {
+    "id": "speak_012",
+    "part": 2,
+    "topic": "A goal you want to achieve",
+    "question": "Describe an important goal you want to achieve in the future.",
+    "followups": [
+      "Why do some people give up on their goals?",
+      "Is it better to set ambitious goals or realistic ones?",
+      "How can friends and family help someone achieve a goal?"
+    ],
+    "vocabulary_hints": ["determination", "milestone", "motivation", "long-term"]
+  },
+  {
+    "id": "speak_013",
+    "part": 3,
+    "topic": "Learning skills",
+    "question": "How has the way people learn new skills changed compared to the past?",
+    "followups": [
+      "What are the advantages and disadvantages of learning skills online?",
+      "Do employers value formal qualifications more than practical skills?",
+      "How can governments encourage lifelong learning?"
+    ],
+    "vocabulary_hints": ["accessibility", "self-discipline", "credential", "adaptability"]
+  },
+  {
+    "id": "speak_014",
+    "part": 3,
+    "topic": "Work-life balance",
+    "question": "Why is work-life balance becoming a more important issue for many people?",
+    "followups": [
+      "Do you think companies have a responsibility to support employees' wellbeing?",
+      "How might remote work affect work-life balance in the long term?",
+      "Are people in your country generally satisfied with their work-life balance?"
+    ],
+    "vocabulary_hints": ["burnout", "flexibility", "boundaries", "wellbeing"]
+  },
+  {
+    "id": "speak_015",
+    "part": 3,
+    "topic": "Urban public spaces",
+    "question": "What role do public spaces play in modern cities?",
+    "followups": [
+      "How should city planners balance green spaces with housing needs?",
+      "Do public spaces help people from different backgrounds interact?",
+      "What challenges do cities face when maintaining public spaces?"
+    ],
+    "vocabulary_hints": ["urban planning", "accessibility", "social interaction", "infrastructure"]
+  },
+  {
+    "id": "speak_016",
+    "part": 3,
+    "topic": "Media and influence",
+    "question": "How much influence do books, news, and online media have on people's opinions today?",
+    "followups": [
+      "Why do some people trust online information more than traditional media?",
+      "What skills do people need to evaluate information critically?",
+      "Should schools teach media literacy as a core subject?"
+    ],
+    "vocabulary_hints": ["misinformation", "credibility", "bias", "media literacy"]
+  },
+  {
+    "id": "speak_017",
+    "part": 3,
+    "topic": "Community and events",
+    "question": "How important are local festivals and community events in modern society?",
+    "followups": [
+      "Can large commercial events still create a sense of community?",
+      "How do community events affect local businesses?",
+      "What kinds of events are likely to become more popular in the future?"
+    ],
+    "vocabulary_hints": ["social cohesion", "cultural identity", "participation", "economic impact"]
+  },
+  {
+    "id": "speak_018",
+    "part": 3,
+    "topic": "Goals and motivation",
+    "question": "Why do people set personal goals, and how do goals affect their behavior?",
+    "followups": [
+      "Do you think society puts too much pressure on people to be successful?",
+      "How can young people learn to set realistic goals?",
+      "Is it more important to focus on the process or the result when pursuing a goal?"
+    ],
+    "vocabulary_hints": ["ambition", "resilience", "expectations", "self-improvement"]
+  }
+]
