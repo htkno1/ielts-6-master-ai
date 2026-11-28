@@ -20,7 +20,7 @@ during implementation. Summary:
 | Mistakes | `GET /mistakes`, `GET /mistakes/stats`, `POST /mistakes/{id}/resolve` |
 | Exams | `GET /exams`, `POST /exams/{id}/start`, `GET /exams/sessions/{id}`, `PUT /exams/sessions/{id}/answers`, `POST /exams/sessions/{id}/submit`, `GET /exams/history` |
 | Dashboard | `GET /dashboard`, `GET /dashboard/weekly` |
-| Knowledge | `GET/POST /knowledge/documents`, `POST /knowledge/search`, `GET /knowledge/context`, `GET /knowledge/strategies` |
+| Knowledge | `GET/POST /knowledge/documents`, `POST /knowledge/search`, `GET /knowledge/context`, `GET /knowledge/strategies`, `GET /knowledge/master-methods` |
 
 ## Example: register and submit a writing task
 
@@ -41,6 +41,19 @@ and `type=` (or `question_type=`), for example `GET /knowledge/strategies?type=T
 `rule_vi`, `steps_vi`, `traps_vi` and optional writing `variants`, plus a `disclaimer_vi`. Every Reading/Listening
 question returned by the exercise endpoints includes the same `strategy` object, and graded `per_question` items
 include it as well so a wrong answer immediately teaches the method for that type.
+
+### Consolidated master method and evidence location
+
+`GET /knowledge/master-methods` (optional `id=` filter) returns six Vietnamese guides from
+`datasets/strategies/master_methods.json`: the universal loop, SKIM 60s, SCAN 20–30s, evidence
+location (`P#-C#`), full-sentence completion and a quick-reference matrix. Every guide has
+`rule_vi`, `steps_vi`, `traps_vi`, provenance, `verified: false` and a `disclaimer_vi`.
+
+Reading/Listening exercise questions and graded `per_question` items also carry a `location`
+object (`paragraph`, `sentence`, `line`, `text`, `label_vi`, `label_en`) pointing at the exact
+sentence or transcript line that supports the answer. It is computed only from bundled text and
+the question's own evidence/keywords; when no reliable match exists the field is omitted rather
+than guessed.
 
 ## Response conventions
 

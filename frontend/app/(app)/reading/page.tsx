@@ -6,6 +6,7 @@ import BilingualText from "@/components/BilingualText";
 import ExerciseCard from "@/components/ExerciseCard";
 import Loading from "@/components/Loading";
 import StrategyPanel, { strategyRule } from "@/components/StrategyPanel";
+import MasterMethodPanel from "@/components/MasterMethodPanel";
 import { useI18n } from "@/lib/i18n";
 import type { ExerciseDetail, ExerciseResult, ExerciseSummary, Question } from "@/lib/types";
 import { asString, displayValue, optionsList } from "@/lib/utils";
@@ -76,6 +77,7 @@ export default function ReadingPage() {
           <BilingualText vi="Đọc bài, trả lời và xem dẫn chứng cùng phân tích diễn giải." en="Read the passage, answer, then review evidence and paraphrase analysis." />
         </p>
       </header>
+      <MasterMethodPanel />
       <StrategyPanel skill="reading" />
       {list.error && <p className="notice" role="alert">{t("errorPrefix")} {list.error}</p>}
       {error && <p className="notice" role="alert">{error}</p>}
@@ -176,6 +178,7 @@ export default function ReadingPage() {
                   <p className="muted">{t("evidence")}: {displayValue(source?.evidence)}</p>
                   <p className="muted">{t("paraphrase")}: {displayValue(source?.paraphrase)}</p>
                    {strategyRule(item.strategy) && <p className="muted">{t("solvingMethods")}: {strategyRule(item.strategy)}</p>}
+                   {item.location && <p className="muted">{t("evidenceLocation")}: {displayValue(item.location.label_vi)} — {displayValue(item.location.text)}</p>}
                 </li>
               );
             })}

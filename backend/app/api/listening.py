@@ -59,7 +59,7 @@ def submit(
     if not exercise:
         raise HTTPException(status_code=404, detail="Listening exercise not found")
     questions = exercise.get("questions", [])
-    score, details, mistakes = grade_questions(questions, payload.answers, skill="listening")
+    score, details, mistakes = grade_questions(questions, payload.answers, skill="listening", container=exercise)
     session = ListeningSession(
         id=uid("lsn"),
         user_id=user.id,

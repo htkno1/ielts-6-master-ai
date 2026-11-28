@@ -98,6 +98,23 @@ def list_strategies(skill: str | None = None, type: str | None = None, question_
     return result
 
 
+@router.get("/master-methods")
+def list_master_methods(id: str | None = None) -> list[dict]:
+    """The consolidated skim / scan / locate / full-sentence method in Vietnamese."""
+    from ..services.catalog import master_methods
+
+    entries = master_methods()
+    if id:
+        entries = [entry for entry in entries if entry.get("id") == id]
+    return [
+        {
+            **entry,
+            "disclaimer_vi": "Đây là hướng dẫn luyện tập tự biên soạn, không phải quy định chính thức của IELTS và không đảm bảo điểm số.",
+        }
+        for entry in entries
+    ]
+
+
 @router.post("/search")
 def search(payload: KnowledgeSearch, db: Session = Depends(get_db)) -> dict:
     from rag import build_context, format_sources, search_chunks

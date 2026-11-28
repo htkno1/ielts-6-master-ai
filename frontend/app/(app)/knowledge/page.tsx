@@ -4,6 +4,7 @@ import { useState, type FormEvent } from "react";
 import { ApiError, apiGet, apiPost, useApiData } from "@/lib/api";
 import BilingualText from "@/components/BilingualText";
 import Loading from "@/components/Loading";
+import MasterMethodPanel from "@/components/MasterMethodPanel";
 import { useI18n } from "@/lib/i18n";
 import type { KnowledgeDocument, KnowledgeSearchResult } from "@/lib/types";
 import { displayValue, formatDate } from "@/lib/utils";
@@ -79,6 +80,7 @@ export default function KnowledgePage() {
           <BilingualText vi="Tài liệu gốc/đã diễn giải, tìm kiếm theo ngữ nghĩa và hiển thị nguồn dẫn." en="Original and paraphrased documents with semantic search and visible provenance." />
         </p>
       </header>
+      <MasterMethodPanel />
       {documents.error && <p className="notice" role="alert">{t("errorPrefix")} {documents.error}</p>}
       {error && <p className="notice" role="alert">{error}</p>}
       {message && <p className="notice-info" role="status">{message}</p>}

@@ -6,7 +6,9 @@ from pathlib import Path
 import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
-os.environ["DATABASE_URL"] = "sqlite:///./test_ielts.db"
+# Absolute path so the engine and the cleanup fixture target the same file,
+# regardless of the directory pytest was launched from.
+os.environ["DATABASE_URL"] = f"sqlite:///{str(ROOT / 'test_ielts.db').replace(os.sep, '/')}"
 os.environ["ENVIRONMENT"] = "test"
 os.environ["SECRET_KEY"] = "unit-test-secret-key-not-for-production"
 

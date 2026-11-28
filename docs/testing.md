@@ -14,9 +14,10 @@ exam timers/answer persistence/submission, dashboard labels, RAG source attribut
 adaptive recommendation and the offline LLM adapter. Tests use a temporary SQLite database and never call external APIs.
 
 Coverage now also checks that every Reading, Listening, Writing and Speaking question type has a rule and solving
-steps, that the strategy endpoint filters correctly, that methods appear on questions and graded results, and that
-the four strategy guides are retrievable. Last verified in this workspace: **36 passed** (one harmless
-Starlette/TestClient deprecation warning).
+steps, that the strategy endpoint filters correctly, that methods appear on questions and graded results, that the
+four strategy guides are retrievable, that all six master-method guides are complete and searchable, that the quick
+reference covers every Reading type, and that evidence locations resolve to real sentences/transcript lines.
+Last verified in this workspace: **42 passed** (one harmless Starlette/TestClient deprecation warning).
 
 ## AI engine self-test
 

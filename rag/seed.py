@@ -20,6 +20,7 @@ _DISCLAIMER = (
 
 
 _STRATEGY_FILE = Path(__file__).resolve().parent.parent / "datasets" / "strategies" / "question_types.json"
+_MASTER_FILE = Path(__file__).resolve().parent.parent / "datasets" / "strategies" / "master_methods.json"
 _STRATEGY_LABELS = {"reading": "Reading", "listening": "Listening", "writing": "Writing", "speaking": "Speaking"}
 _STRATEGY_NOTE = (
     "\n\nLưu ý: đây là cách giải gợi ý do hệ thống biên soạn để luyện tập, không phải quy định "
@@ -65,6 +66,45 @@ def strategy_documents() -> list[dict[str, Any]]:
                 "metadata": {
                     "kind": f"{skill}_question_type_strategies",
                     "skill": skill,
+                    "language": "vi",
+                    "verified": False,
+                },
+            }
+        )
+    return documents
+
+
+def master_method_documents() -> list[dict[str, Any]]:
+    """One retrievable guide per consolidated method (skim, scan, locate, full sentence)."""
+    try:
+        with _MASTER_FILE.open(encoding="utf-8") as handle:
+            entries = json.load(handle)
+    except (OSError, ValueError):
+        return []
+    documents: list[dict[str, Any]] = []
+    for entry in entries:
+        lines = [
+            f"Tên phương pháp: {entry.get('title_vi', '')}.",
+            f"Quy luật: {entry.get('rule_vi', '')}",
+            "Cách làm:",
+        ]
+        lines.extend(f"{index}. {step}" for index, step in enumerate(entry.get("steps_vi", []), start=1))
+        for row in entry.get("matrix", []):
+            lines.append(
+                f"- {row.get('type', '')}: chế độ {row.get('mode', '')}; "
+                f"vị trí {row.get('locate', '')}; đáp án {row.get('answer_shape', '')}"
+            )
+        if entry.get("traps_vi"):
+            lines.append("Bẫy thường gặp: " + "; ".join(entry["traps_vi"]))
+        documents.append(
+            {
+                "title": str(entry.get("title_vi", "Master method")),
+                "source": _SOURCE,
+                "content": "\n".join(lines) + _STRATEGY_NOTE + _DISCLAIMER,
+                "metadata": {
+                    "kind": "master_method",
+                    "method_id": entry.get("id"),
+                    "skill": "reading_listening",
                     "language": "vi",
                     "verified": False,
                 },
@@ -223,4 +263,4 @@ def seed_documents() -> list[dict[str, Any]]:
             },
         },
     ]
-    return documents + strategy_documents()
+    return documents + strategy_documents() + master_method_documents()

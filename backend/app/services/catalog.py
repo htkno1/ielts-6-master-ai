@@ -69,6 +69,11 @@ def question_strategies() -> list[dict]:
     return collection("strategies/question_types.json")
 
 
+def master_methods() -> list[dict]:
+    """Consolidated skim / scan / locate / full-sentence method and quick reference."""
+    return collection("strategies/master_methods.json")
+
+
 def _type_key(value: Any) -> str:
     return re.sub(r"[^a-z0-9]", "", str(value or "").casefold())
 
@@ -133,12 +138,15 @@ def by_id(items: list[dict], item_id: str) -> dict | None:
     return None
 
 
-def public_question(question: dict, skill: str | None = None) -> dict:
+def public_question(question: dict, skill: str | None = None, container: dict | None = None) -> dict:
     allowed = ("id", "type", "prompt", "options", "audio_status", "note")
     result = {k: question[k] for k in allowed if k in question}
     strategy = public_strategy(strategy_for(skill, question.get("type")))
     if strategy:
         result["strategy"] = strategy
+    location = locate_evidence(container, question, skill)
+    if location:
+        result["location"] = location
     return result
 
 
@@ -167,7 +175,7 @@ def public_exercise(exercise: dict, skill: str) -> dict:
     )
     result = {k: exercise[k] for k in allowed if k in exercise}
     if skill in {"listening", "reading"}:
-        result["questions"] = [public_question(q, skill) for q in exercise.get("questions", [])]
+        result["questions"] = [public_question(q, skill, exercise) for q in exercise.get("questions", [])]
     if skill == "reading":
         result["vocabulary"] = exercise.get("vocabulary", [])
     if skill == "listening":
@@ -178,6 +186,83 @@ def public_exercise(exercise: dict, skill: str) -> dict:
 
 def normalize_text(value: Any) -> str:
     return re.sub(r"\s+", " ", str(value or "").strip()).casefold()
+
+
+_SENTENCE_SPLIT = re.compile(r"(?<=[.!?])\s+")
+
+
+def _overlap(needle: str, haystack: str) -> float:
+    words = {word for word in re.findall(r"[a-z0-9]+", needle) if len(word) >= 4}
+    if not words:
+        return 0.0
+    found = set(re.findall(r"[a-z0-9]+", haystack))
+    return len(words & found) / len(words)
+
+
+def locate_evidence(container: dict | None, question: dict, skill: str | None) -> dict | None:
+    """Find the paragraph/line and sentence holding a question's evidence.
+
+    Uses only bundled text and the question's own evidence/keywords: it never invents
+    a location and returns None when there is no usable source text or match.
+    """
+    if not container or skill not in {"reading", "listening"}:
+        return None
+    source = container.get("passage") if skill == "reading" else container.get("transcript")
+    if not isinstance(source, str) or not source.strip():
+        return None
+
+    needle = normalize_text(question.get("evidence"))
+    if skill == "listening" and not needle:
+        keywords = question.get("keywords") or []
+        needle = normalize_text(" ".join(str(word) for word in keywords))
+
+    if skill == "reading":
+        paragraphs = [part.strip() for part in re.split(r"\n\s*\n", source) if part.strip()]
+        best: tuple[float, int, int, str] | None = None
+        for p_index, paragraph in enumerate(paragraphs, start=1):
+            norm_para = normalize_text(paragraph)
+            if needle and needle in norm_para:
+                score = 1.0
+            else:
+                score = _overlap(needle, norm_para)
+            if score <= 0:
+                continue
+            sentences = [part.strip() for part in _SENTENCE_SPLIT.split(paragraph) if part.strip()]
+            for s_index, sentence in enumerate(sentences, start=1):
+                local = _overlap(needle, normalize_text(sentence)) if needle else 0.0
+                if needle and needle in normalize_text(sentence):
+                    local = 1.0
+                combined = 0.6 * local + 0.4 * score
+                if local >= 0.3 and (best is None or combined > best[0]):
+                    best = (combined, p_index, s_index, sentence)
+        if not best or best[0] < 0.35:
+            return None
+        _, p_index, s_index, sentence = best
+        return {
+            "paragraph": p_index,
+            "sentence": s_index,
+            "text": sentence[:300],
+            "label_vi": f"Đoạn {p_index}, câu {s_index}",
+            "label_en": f"Paragraph {p_index}, sentence {s_index}",
+        }
+
+    lines = [line.strip() for line in source.splitlines() if line.strip()]
+    keywords = [normalize_text(word) for word in (question.get("keywords") or []) if normalize_text(word)]
+    best_line: tuple[int, int, str] | None = None
+    for index, line in enumerate(lines, start=1):
+        norm_line = normalize_text(line)
+        score = 2 if needle and needle in norm_line else sum(1 for word in keywords if word in norm_line)
+        if score and (best_line is None or score > best_line[0]):
+            best_line = (score, index, line)
+    if not best_line:
+        return None
+    _, index, line = best_line
+    return {
+        "line": index,
+        "text": line[:300],
+        "label_vi": f"Dòng {index} trong transcript",
+        "label_en": f"Transcript line {index}",
+    }
 
 
 def normalized_answer(value: Any, options: list) -> str:
@@ -197,7 +282,10 @@ def normalized_answer(value: Any, options: list) -> str:
 
 
 def grade_questions(
-    questions: list[dict], answers: dict[str, Any], skill: str | None = None
+    questions: list[dict],
+    answers: dict[str, Any],
+    skill: str | None = None,
+    container: dict | None = None,
 ) -> tuple[int, list[dict], list[dict]]:
     """Return (score, per_question details, mistake payloads)."""
     details: list[dict] = []
@@ -207,6 +295,7 @@ def grade_questions(
         qid = str(question.get("id", ""))
         expected = question.get("answer")
         method = public_strategy(strategy_for(skill, question.get("type")))
+        location = locate_evidence(container, question, skill)
         if expected is None:
             details.append(
                 {
@@ -218,6 +307,7 @@ def grade_questions(
                     "answer": None,
                     "explanation": "Manually reviewed section: no objective answer key.",
                     "strategy": method,
+                    "location": location,
                 }
             )
             continue
@@ -234,6 +324,7 @@ def grade_questions(
                     "answer": expected,
                     "explanation": question.get("explanation_vi", question.get("evidence", "")),
                     "strategy": method,
+                    "location": location,
                 }
             )
         details.append(
@@ -249,6 +340,7 @@ def grade_questions(
                 "distractors": question.get("distractors", []),
                 "spelling_notes": question.get("spelling_notes", []),
                 "strategy": method,
+                "location": location,
             }
         )
     return score, details, mistakes

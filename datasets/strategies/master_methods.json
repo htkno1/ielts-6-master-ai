@@ -1,0 +1,138 @@
+[
+  {
+    "id": "master_universal_loop",
+    "title_vi": "Vòng lặp chung cho MỌI câu (nhẩm trong 10 giây)",
+    "rule_vi": "Skim để biết câu nằm đoạn nào → đọc câu hỏi để lấy neo → scan paraphrase để tìm câu bằng chứng → đối chiếu rồi viết đáp án đúng giới hạn. Không bao giờ trả lời trước khi có bằng chứng.",
+    "steps_vi": [
+      "Skim 45–60 giây: title + câu đầu/mỗi đoạn → ghi mã nội dung từng đoạn (P1 = nguyên nhân, P2 = giải pháp...).",
+      "Đọc câu hỏi: khoanh dạng bài (heading / T-F-NG / completion / MCQ) và 2–3 từ neo (tên riêng, số, năm, thuật ngữ).",
+      "Scan: đổi neo sang đồng nghĩa/đổi từ loại rồi quét; khi gặp neo, đọc cả câu chứa nó + 1 câu liền kề.",
+      "Đối chiếu 3 lớp: cùng chủ thể? cùng thời gian? cùng mức độ (some/all, may/must)?",
+      "Ghi vị trí 'P#-C# — cụm bằng chứng' vào nháp, sau đó mới chọn/viết đáp án.",
+      "Kiểm tra cuối: số từ, chính tả, hình thái từ, và đọc lại cả câu hoàn chỉnh."
+    ],
+    "traps_vi": [
+      "Đọc từng chữ từ đầu đến cuối bài",
+      "Trả lời bằng kiến thức cá nhân thay vì bằng chứng",
+      "Chọn ngay câu đầu tiên có từ khóa mà không đọc hết câu"
+    ],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "master_skim",
+    "title_vi": "SKIM 60 giây — biết bài nói gì và câu nằm đoạn nào",
+    "rule_vi": "Skim là đọc lướt để lấy khung bài, không phải đọc hiểu từng câu. Mục tiêu: chủ đề, số đoạn, nhiệm vụ từng đoạn và dạng câu hỏi — để biết nên scan đoạn nào.",
+    "steps_vi": [
+      "10 giây: nhìn title, phụ đề, mọi chữ in đậm/nghiêng, nhãn biểu đồ hoặc hình.",
+      "30 giây: đọc câu đầu mỗi đoạn, liếc câu cuối; bỏ qua ví dụ, số liệu và danh sách dài.",
+      "10 giây: ghi mã đoạn bên lề (P1 = bối cảnh, P2 = nguyên nhân, P3 = kết quả...) theo thứ tự xuất hiện.",
+      "10 giây: đọc lướt toàn bộ câu hỏi để biết dạng nào cần skim (headings/main idea) và dạng nào cần scan (chi tiết).",
+      "Nếu là Matching Headings: đọc tất cả tiêu đề trước, rồi đối chiếu ý chính từng đoạn."
+    ],
+    "traps_vi": [
+      "Dịch từng câu trong đầu làm chậm nhịp",
+      "Đọc quá kỹ một đoạn rồi quay lại đoạn cũ nhiều lần",
+      "Chọn tiêu đề theo một ví dụ nhỏ thay vì ý chính cả đoạn"
+    ],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "master_scan",
+    "title_vi": "SCAN 20–30 giây — định vị bằng paraphrase",
+    "rule_vi": "Scan là quét mắt tìm tín hiệu cụ thể, không đọc lan man. Từ khóa trong câu hỏi gần như luôn được diễn giải khác đi trong bài.",
+    "steps_vi": [
+      "Gạch chân 2–3 neo: tên riêng, con số, năm, đơn vị, danh từ hiếm.",
+      "Đổi mỗi neo thành 1–2 paraphrase trước khi quét (study → research; important → significant; city → urban).",
+      "Quét theo đường z hoặc theo cột; mắt dừng ở chữ in đậm, số, ngoặc, dấu ngoặc kép và tên riêng.",
+      "Khi thấy neo hoặc paraphrase, đọc từ đầu câu đến hết câu đó, rồi đọc thêm 1 câu trước/sau.",
+      "Nếu sau 20 giây chưa thấy, đổi synonym và quét vòng 2; đừng đứng mãi tại một đoạn."
+    ],
+    "traps_vi": [
+      "Chỉ tìm từ giống hệt nên bỏ lỡ paraphrase",
+      "Dừng ở lần xuất hiện đầu tiên dù câu sau sửa thông tin ('actually', 'however')",
+      "Quét cả bài mà không có neo cụ thể"
+    ],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "master_locate",
+    "title_vi": "ĐỊNH VỊ CÂU BẰNG CHỨNG — biết câu đó nằm ở chổ nào",
+    "rule_vi": "Mỗi đáp án có một câu bằng chứng duy nhất. Vị trí được xác định bằng bộ ba (đoạn P#, câu C#, cụm trích dẫn); phải đọc trọn câu chứa bằng chứng và ngữ cảnh liền kề trước khi chọn.",
+    "steps_vi": [
+      "Chọn neo mạnh nhất trong câu hỏi (tên/số/thuật ngữ hiếm hơn từ thông thường).",
+      "Scan neo → ghi P# (thứ tự đoạn) và C# (thứ tự câu trong đoạn) ngay cạnh số câu hỏi.",
+      "Đọc từ đầu câu chứa neo đến hết câu; nếu ý bị nối sang câu khác, mở rộng thêm 1 câu mỗi chiều.",
+      "Đối chiếu 3 lớp: chủ thể có cùng không? thời gian có cùng không? mức độ có bị đổi (some → all, may → must) không?",
+      "Ghi cụm nguyên văn làm bằng chứng: 'P2-C3: access to trees affects physical and mental health'.",
+      "Nếu cùng tên xuất hiện ở nhiều đoạn, liệt kê tất cả rồi loại dần bằng số liệu/ngày/đại từ (he, they, this)."
+    ],
+    "traps_vi": [
+      "Nhầm câu có cùng từ nhưng thuộc chủ thể khác",
+      "Lấy câu mô tả thay vì câu kết luận",
+      "Bỏ qua từ nối đổi ý: however, although, actually, instead",
+      "Chỉ nhớ đại ý nên không chỉ được đoạn khi cần giải thích"
+    ],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "master_full_sentence",
+    "title_vi": "LÀM FULL CÂU — Sentence / Note / Table / Flow / Summary / Short Answer",
+    "rule_vi": "Đáp án là một cụm ngắn lấy nguyên văn từ bài đọc hoặc audio, khớp từ loại và giới hạn số từ. Sau khi điền phải đọc lại cả câu hoàn chỉnh để kiểm tra ngữ pháp và nghĩa.",
+    "steps_vi": [
+      "Đọc toàn câu/ghi chú trước: xác định chỗ trống và giới hạn (ONE WORD / TWO WORDS / NO MORE THAN TWO WORDS).",
+      "Dự đoán từ loại nhờ ngữ pháp: sau 'a/an' là danh từ số ít; sau 'to' là động từ nguyên mẫu; sau 'and' là cùng loại với vế trước; sau tính từ thường là danh từ.",
+      "Dùng SCAN + ĐỊNH VỊ để tìm đúng câu bằng chứng; không lấy câu chỉ có từ giống mà sai ý.",
+      "Chép nguyên văn cụm từ: giữ số nhiều/số ít, thì, dấu gạch nối, viết hoa tên riêng; không thay bằng đồng nghĩa của mình.",
+      "Đếm từ: cụm gồm 'the' + danh từ thì tính cả mạo từ; vượt limit là sai dù ý đúng.",
+      "Đọc lại cả câu hoàn chỉnh: chủ ngữ–động từ khớp? nghĩa khớp câu hỏi? không thừa từ nối?",
+      "Với Short Answer: ghi cụm ngắn nhất, không thêm 'Because...' hay câu hoàn chỉnh."
+    ],
+    "traps_vi": [
+      "Tự thay từ bằng đồng nghĩa làm mất đáp án nguyên văn",
+      "Thêm mạo từ/giới từ vượt quá số từ cho phép",
+      "Sai hình thái: số nhiều, thì quá khứ, dấu gạch nối",
+      "Điền đúng từ nhưng lấy từ câu sai vị trí"
+    ],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  },
+  {
+    "id": "master_quick_ref",
+    "title_vi": "BẢNG TRA CỨU NHANH — dạng bài → cách làm → hình dạng đáp án",
+    "rule_vi": "Không dùng cùng một tốc độ cho mọi dạng: heading/main idea dùng SKIM; mọi dạng chi tiết dùng SCAN + ĐỊNH VỊ; dạng điền dùng thêm LÀM FULL CÂU.",
+    "steps_vi": [
+      "Xác định dạng câu hỏi trong đề, đối chiếu cột 'Loại câu hỏi' của bảng.",
+      "Áp đúng chế độ ở cột 'Chế độ' (skim cho ý chính; scan + locate cho chi tiết).",
+      "Tìm đúng vị trí theo cột 'Vị trí', đọc trọn câu bằng chứng.",
+      "Viết đáp án đúng hình dạng cột 'Dạng đáp án' và kiểm tra giới hạn số từ."
+    ],
+    "matrix": [
+      {"type": "Matching Headings", "mode": "skim", "locate": "ý chính cả đoạn, câu đầu/cuối", "answer_shape": "chữ cái tiêu đề"},
+      {"type": "T/F/NG", "mode": "scan + locate", "locate": "câu chứa neo, đọc trọn câu", "answer_shape": "True / False / Not Given"},
+      {"type": "Yes/No/NG", "mode": "scan + locate", "locate": "câu có từ chỉ quan điểm của tác giả", "answer_shape": "Yes / No / Not Given"},
+      {"type": "Multiple Choice", "mode": "scan + locate", "locate": "paraphrase của đề, đọc hết đoạn", "answer_shape": "một phương án đúng hoàn toàn"},
+      {"type": "Matching Information", "mode": "scan + locate", "locate": "chi tiết cụ thể trong từng đoạn", "answer_shape": "chữ cái đoạn"},
+      {"type": "Matching Features", "mode": "scan + locate", "locate": "tên đối tượng + đại từ thay thế", "answer_shape": "tên đối tượng"},
+      {"type": "Matching Sentence Endings", "mode": "scan + grammar", "locate": "câu bằng chứng + cấu trúc vế đầu", "answer_shape": "vế nối khớp ngữ pháp và nghĩa"},
+      {"type": "Summary Completion", "mode": "scan + full sentence", "locate": "paraphrase trong đoạn tóm tắt", "answer_shape": "từ/cụm nguyên văn, đếm từ"},
+      {"type": "Note Completion", "mode": "scan + full sentence", "locate": "theo thứ tự nhóm ghi chú", "answer_shape": "từ/cụm nguyên văn"},
+      {"type": "Table Completion", "mode": "scan + full sentence", "locate": "giao hàng/cột", "answer_shape": "từ/cụm nguyên văn"},
+      {"type": "Flow-chart Completion", "mode": "scan + full sentence", "locate": "từ chỉ trình tự first/then/finally", "answer_shape": "từ/cụm đúng bước"},
+      {"type": "Diagram Label Completion", "mode": "scan + full sentence", "locate": "từ chỉ vị trí/chiều không gian", "answer_shape": "nhãn nguyên văn"},
+      {"type": "Sentence Completion", "mode": "scan + full sentence", "locate": "câu có paraphrase của đề", "answer_shape": "cụm khớp từ loại"},
+      {"type": "Short Answer", "mode": "scan + full sentence", "locate": "câu trả lời cụ thể (ai/gì/khi nào)", "answer_shape": "cụm ngắn nhất"},
+      {"type": "Listening: form/note/table/flow/summary/sentence/short answer", "mode": "predict + scan transcript", "locate": "dòng transcript có paraphrase, nghe câu sửa lại", "answer_shape": "từ nghe được, đúng limit"},
+      {"type": "Listening: MCQ/matching/map", "mode": "predict + scan", "locate": "người nói/đặc điểm/chỉ dẫn đường", "answer_shape": "phương án / tên / nhãn bản đồ"}
+    ],
+    "traps_vi": [
+      "Dùng skim cho câu hỏi chi tiết → không tìm được vị trí",
+      "Dùng scan cho matching headings → thấy ví dụ nhỏ tưởng là ý chính"
+    ],
+    "source": "Original internal study guide based on publicly described IELTS task formats (paraphrased; not official wording)",
+    "verified": false
+  }
+]

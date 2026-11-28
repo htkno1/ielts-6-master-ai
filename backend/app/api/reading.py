@@ -44,7 +44,7 @@ def submit(
     if not exercise:
         raise HTTPException(status_code=404, detail="Reading exercise not found")
     questions = exercise.get("questions", [])
-    score, details, mistakes = grade_questions(questions, payload.answers, skill="reading")
+    score, details, mistakes = grade_questions(questions, payload.answers, skill="reading", container=exercise)
     attempt = create_attempt(
         db,
         user_id=user.id,

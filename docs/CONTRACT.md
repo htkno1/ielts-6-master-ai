@@ -27,7 +27,8 @@ All paths relative to `ielts-6-master-ai/`.
 - `GET /mistakes?category=&resolved=`, `POST /mistakes/{id}/resolve`
 - `GET /exams`, `POST /exams/{id}/start` -> session, `GET /exams/sessions/{id}`, `PUT /exams/sessions/{id}/answers` `{answers:{}}`, `POST /exams/sessions/{id}/submit` -> analysis, `GET /exams/history`
 - `GET /dashboard`, `GET /dashboard/weekly`
-- `POST /knowledge/documents` `{title,source,content,metadata?}`, `GET /knowledge/documents`, `POST /knowledge/search` `{query,top_k?,metadata_filter?}`, `GET /knowledge/context?query=`
+- `POST /knowledge/documents` `{title,source,content,metadata?}`, `GET /knowledge/documents`, `POST /knowledge/search` `{query,top_k?,metadata_filter?}`, `GET /knowledge/context?query=`, `GET /knowledge/strategies?skill=&type=`, `GET /knowledge/master-methods?id=`
+- Reading/Listening `questions[]` and graded `per_question[]` include `strategy` (when a type matches) and `location` `{paragraph?,sentence?,line?,text?,label_vi?,label_en?}` (only when text evidence is found)
 
 ## Python package interfaces
 

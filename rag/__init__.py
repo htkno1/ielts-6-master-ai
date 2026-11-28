@@ -2,7 +2,7 @@
 
 from .chunking import chunk_document
 from .embeddings import cosine_similarity, embed, tokenize
-from .seed import seed_documents, strategy_documents
+from .seed import master_method_documents, seed_documents, strategy_documents
 from .vector_store import build_context, format_sources, search_chunks
 
 __all__ = [
@@ -15,4 +15,5 @@ __all__ = [
     "format_sources",
     "seed_documents",
     "strategy_documents",
+    "master_method_documents",
 ]

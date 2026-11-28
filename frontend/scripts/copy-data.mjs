@@ -19,6 +19,7 @@ const files = [
   "roadmap/roadmap.json",
   "exams/exams.json",
   "strategies/question_types.json",
+  "strategies/master_methods.json",
 ];
 
 for (const relative of files) {

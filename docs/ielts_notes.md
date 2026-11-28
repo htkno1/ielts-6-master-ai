@@ -18,6 +18,17 @@ variants) and 3 Speaking parts. Each entry has a Vietnamese `rule_vi`, ordered `
 `verified: false`. It is exposed through `GET /knowledge/strategies`, attached to questions and graded results, shown
 in the four skill pages, and converted into four per-skill RAG guides.
 
+## Consolidated skim / scan / locate / full-sentence method
+
+`datasets/strategies/master_methods.json` adds six cross-skill guides: the 10-second universal
+loop, SKIM 60s (map each paragraph), SCAN 20–30s (paraphrase anchors), evidence location labelled
+`P#-C#`, full-sentence completion (predict word class, copy verbatim, count words, re-read the
+whole sentence), and a quick-reference matrix covering every Reading type plus Listening tasks.
+It is served by `GET /knowledge/master-methods`, bundled into the static site, shown in the
+Reading/Listening/Knowledge pages, and indexed as six RAG guides. Reading/Listening questions and
+graded results also carry a `location` field naming the supporting paragraph/sentence or
+transcript line. All entries are internal heuristics with `verified: false`.
+
 These are **original study heuristics**, not official IELTS regulations or examiner descriptors. Where a question type
 is not yet exercised in the bundled content (for example Reading Note Completion or Listening Summary Completion),
 the method is still available for future exercises. The platform never presents a memorisation script or a guaranteed

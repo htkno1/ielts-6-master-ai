@@ -185,6 +185,15 @@ export interface ExerciseDetail extends ExerciseSummary {
   [key: string]: unknown;
 }
 
+export interface EvidenceLocation {
+  paragraph?: number;
+  sentence?: number;
+  line?: number;
+  text?: string;
+  label_vi?: string;
+  label_en?: string;
+}
+
 export interface PerQuestionResult {
   item_id?: string;
   question_id?: string;
@@ -197,6 +206,7 @@ export interface PerQuestionResult {
   keywords?: string[];
   distractors?: string[];
   spelling_notes?: string[];
+  location?: EvidenceLocation;
   [key: string]: unknown;
 }
 

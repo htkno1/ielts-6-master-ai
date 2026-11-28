@@ -65,12 +65,45 @@ function publicStrategy(strategy: AnyRecord | undefined): AnyRecord | null {
   };
 }
 
-function grade(questions: AnyRecord[], answers: AnyRecord, strategies: AnyRecord[], skill: string) {
+function locateOffline(container: AnyRecord | undefined, question: AnyRecord, skill: string): AnyRecord | null {
+  const source = skill === "reading" ? container?.passage : container?.transcript;
+  if (!source || typeof source !== "string") return null;
+  const needle = norm(question.evidence ?? (skill === "listening" ? (question.keywords ?? []).join(" ") : ""));
+  if (skill === "reading") {
+    const paragraphs = source.split(/\n\s*\n/).map((part) => part.trim()).filter(Boolean);
+    for (let p = 0; p < paragraphs.length; p += 1) {
+      const sentences = paragraphs[p].split(/(?<=[.!?])\s+/).map((part) => part.trim()).filter(Boolean);
+      for (let s = 0; s < sentences.length; s += 1) {
+        if (needle && norm(sentences[s]).includes(needle)) {
+          return {
+            paragraph: p + 1,
+            sentence: s + 1,
+            text: sentences[s].slice(0, 300),
+            label_vi: `Đoạn ${p + 1}, câu ${s + 1}`,
+          };
+        }
+      }
+    }
+    return null;
+  }
+  const keywords: string[] = ((question.keywords ?? []) as unknown[]).map((word) => norm(word)).filter(Boolean);
+  const lines = source.split("\n").map((line) => line.trim()).filter(Boolean);
+  for (let i = 0; i < lines.length; i += 1) {
+    const lower = norm(lines[i]);
+    if ((needle && lower.includes(needle)) || keywords.some((word) => lower.includes(word))) {
+      return { line: i + 1, text: lines[i].slice(0, 300), label_vi: `Dòng ${i + 1} trong transcript` };
+    }
+  }
+  return null;
+}
+
+function grade(questions: AnyRecord[], answers: AnyRecord, strategies: AnyRecord[], skill: string, container?: AnyRecord) {
   let score = 0;
   const details: AnyRecord[] = [];
   const mistakes: AnyRecord[] = [];
   for (const question of questions ?? []) {
     const given = answers[question.id];
+    const location = locateOffline(container, question, skill);
     const correct = given !== undefined && given !== null && norm(question.answer) === answerOf(given, question.options ?? []);
     if (correct) score += 1;
     else {
@@ -94,6 +127,7 @@ function grade(questions: AnyRecord[], answers: AnyRecord, strategies: AnyRecord
       distractors: question.distractors ?? [],
       spelling_notes: question.spelling_notes ?? [],
       strategy: publicStrategy(findStrategy(strategies, skill, question.type)),
+      location,
     });
   }
   return { score, correct: score, total: questions?.length ?? 0, details, mistakes };
@@ -114,6 +148,7 @@ function exerciseView(exercise: AnyRecord, skill: string, detail: boolean, strat
       prompt: question.prompt,
       options: question.options ?? [],
       strategy: publicStrategy(findStrategy(strategies, skill, question.type)),
+      location: locateOffline(exercise, question, skill),
     })),
   };
   if (detail) {
@@ -174,6 +209,10 @@ export async function offlineRequest<T>(path: string, method: string, body: any)
     if (clean === "/knowledge/strategies") {
       return strategies.map((item) => ({ ...item, disclaimer_vi: "Đây là hướng dẫn luyện tập tự biên soạn, không phải quy định chính thức của IELTS." })) as T;
     }
+    if (clean === "/knowledge/master-methods") {
+      const methods = await load<AnyRecord[]>("strategies/master_methods.json");
+      return methods.map((item) => ({ ...item, disclaimer_vi: "Đây là hướng dẫn luyện tập tự biên soạn, không phải quy định chính thức của IELTS." })) as T;
+    }
     if (clean === "/diagnostic/questions") {
       const questions = await load<AnyRecord[]>("diagnostic/questions.json");
       const order = ["listening", "reading", "writing", "speaking", "grammar", "vocabulary", "fluency", "pronunciation"];
@@ -212,7 +251,7 @@ export async function offlineRequest<T>(path: string, method: string, body: any)
       const all = await load<AnyRecord[]>(skill === "reading" ? "reading/exercises.json" : "listening/exercises.json");
       const exercise = all.find((item) => item.id === id);
       if (!exercise) throw new Error("Bài tập không tồn tại");
-      const result = grade(exercise.questions ?? [], answers, strategies, skill);
+      const result = grade(exercise.questions ?? [], answers, strategies, skill, exercise);
       return {
         ...result,
         per_question: result.details,
