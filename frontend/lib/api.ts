@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import { OFFLINE_MODE, offlineRequest } from "./offline";
 import type { AuthResponse, LoginPayload, RegisterPayload, User } from "./types";
 import { asString, displayValue } from "./utils";
 
@@ -20,6 +21,7 @@ export class ApiError extends Error {
 }
 
 export function getToken(): string | null {
+  if (OFFLINE_MODE) return "offline-demo";
   if (typeof window === "undefined") return null;
   return window.localStorage.getItem(TOKEN_KEY);
 }
@@ -83,6 +85,17 @@ export async function apiRequest<T>(path: string, config: RequestConfig = {}): P
       cache: "no-store",
     });
   } catch (error) {
+    if (OFFLINE_MODE) {
+      try {
+        return await offlineRequest<T>(path, method, body);
+      } catch (offlineError) {
+        throw new ApiError(
+          offlineError instanceof Error ? offlineError.message : "Offline mode unavailable",
+          0,
+          null,
+        );
+      }
+    }
     throw new ApiError(
       error instanceof Error ? error.message : "Network request failed",
       0,

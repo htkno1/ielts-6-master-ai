@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
-import { logout } from "@/lib/api";
+import { getToken, logout } from "@/lib/api";
+import { OFFLINE_MODE } from "@/lib/offline";
 import { useI18n } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 import LanguageToggle from "./LanguageToggle";
@@ -50,8 +51,8 @@ export default function AppShell({ children }: { children: ReactNode }) {
   const [authenticated, setAuthenticated] = useState(false);
 
   useEffect(() => {
-    setAuthenticated(Boolean(window.localStorage.getItem("ielts_access_token")));
-    const sync = () => setAuthenticated(Boolean(window.localStorage.getItem("ielts_access_token")));
+    setAuthenticated(Boolean(getToken()));
+    const sync = () => setAuthenticated(Boolean(getToken()));
     window.addEventListener("ielts-auth-change", sync);
     window.addEventListener("storage", sync);
     return () => {
@@ -141,7 +142,10 @@ export default function AppShell({ children }: { children: ReactNode }) {
         <aside className="hidden w-56 shrink-0 lg:block">
           <div className="sticky top-24">{nav()}</div>
         </aside>
-        <main className="min-w-0 flex-1">{children}</main>
+        <main className="min-w-0 flex-1">
+          {OFFLINE_MODE && <div className="notice mb-4" role="note">{t("offlineNotice")}</div>}
+          {children}
+        </main>
       </div>
       <footer className="border-t border-line px-4 py-6 text-center text-xs text-muted">
         <p>{t("estimateDisclaimer")}</p>
