@@ -9,6 +9,22 @@ const config: Config = {
   ],
   theme: {
     extend: {
+      // Local/system fonts only: no network font request can fail on the static site.
+      // Explicit Vietnamese-capable fallbacks keep diacritics rendered by the OS.
+      fontFamily: {
+        sans: [
+          "Inter",
+          "Segoe UI",
+          "Roboto",
+          "Helvetica Neue",
+          "Arial",
+          "Noto Sans",
+          "sans-serif",
+          "Apple Color Emoji",
+          "Segoe UI Emoji",
+          "Noto Color Emoji",
+        ],
+      },
       colors: {
         surface: "rgb(var(--surface) / <alpha-value>)",
         panel: "rgb(var(--panel) / <alpha-value>)",
