@@ -8,6 +8,23 @@ AI-assisted feedback, mistake review, spaced repetition, mock examinations, and 
 > Listening audio is **not generated**: exercises ship with transcripts and become playable only when a learner
 > registers a lawfully obtained audio file.
 
+## Live website
+
+- **Live static app:** https://htkno1.github.io/ielts-6-master-ai/
+- **Source repository:** https://github.com/htkno1/ielts-6-master-ai
+
+Pushes to `main` run `.github/workflows/deploy-pages.yml`, which installs the frontend, builds a static export with
+`NEXT_PUBLIC_OFFLINE_MODE=true`, and publishes `frontend/out` to GitHub Pages. The live build uses the original JSON
+datasets bundled under `frontend/public/data`, so Reading/Listening practice, strategies, vocabulary and grammar work
+without a server. It is explicitly labelled as offline practice: there is **no hosted backend**, so real accounts,
+AI writing/speaking feedback, saved progress, adaptive recommendations and listening audio require running the
+FastAPI backend locally (or deploying it to a host with a database). Sign-in on the static site is a clearly marked
+demo session only.
+
+To deploy a fork: create a public repo, push `main`, enable **Settings → Pages → Source: GitHub Actions**, and the same
+workflow will publish to `https://<owner>.github.io/<repo>/`. If your repo has a different name, update
+`NEXT_PUBLIC_BASE_PATH` in `.github/workflows/deploy-pages.yml` to `/<repo-name>`.
+
 ## Project layout
 
 ```

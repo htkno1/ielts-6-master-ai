@@ -230,6 +230,20 @@ export async function offlineRequest<T>(path: string, method: string, body: any)
     const result = grade(topic.exercises ?? [], answers, strategies, "writing");
     return { ...result, per_question: result.details, note_vi: NOTE_VI } as T;
   }
+  if (clean === "/auth/login" || clean === "/auth/register") {
+    // Demo session only: no account is created and nothing is stored on a server.
+    return {
+      access_token: "offline-demo",
+      token_type: "bearer",
+      user: {
+        id: "offline_learner",
+        email: String(body?.email ?? "offline@demo.local"),
+        full_name: String(body?.full_name ?? "Offline learner"),
+        native_language: String(body?.native_language ?? "vi"),
+      },
+      note_vi: "Chế độ tĩnh: đây là phiên demo, không tạo tài khoản thật và không lưu dữ liệu máy chủ.",
+    } as T;
+  }
   if (clean === "/diagnostic/submit") {
     return {
       profile_id: null,

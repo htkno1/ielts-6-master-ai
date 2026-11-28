@@ -68,6 +68,18 @@ function errorMessage(payload: unknown, status: number): string {
 
 export async function apiRequest<T>(path: string, config: RequestConfig = {}): Promise<T> {
   const { method = "GET", body, auth = true } = config;
+  // In the static build, never contact a localhost API: resolve from bundled data only.
+  if (OFFLINE_MODE) {
+    try {
+      return await offlineRequest<T>(path, method, body);
+    } catch (offlineError) {
+      throw new ApiError(
+        offlineError instanceof Error ? offlineError.message : "Offline mode unavailable",
+        0,
+        null,
+      );
+    }
+  }
   const url = `${API_BASE}${path.startsWith("/") ? path : `/${path}`}`;
   const headers: Record<string, string> = { Accept: "application/json" };
   if (body !== undefined) headers["Content-Type"] = "application/json";
@@ -85,17 +97,6 @@ export async function apiRequest<T>(path: string, config: RequestConfig = {}): P
       cache: "no-store",
     });
   } catch (error) {
-    if (OFFLINE_MODE) {
-      try {
-        return await offlineRequest<T>(path, method, body);
-      } catch (offlineError) {
-        throw new ApiError(
-          offlineError instanceof Error ? offlineError.message : "Offline mode unavailable",
-          0,
-          null,
-        );
-      }
-    }
     throw new ApiError(
       error instanceof Error ? error.message : "Network request failed",
       0,

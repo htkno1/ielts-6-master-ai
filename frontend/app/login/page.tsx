@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState, type FormEvent } from "react";
 import { ApiError, login } from "@/lib/api";
+import { OFFLINE_MODE } from "@/lib/offline";
 import { useI18n } from "@/lib/i18n";
 import BilingualText from "@/components/BilingualText";
 
@@ -32,6 +33,7 @@ export default function LoginPage() {
   return (
     <main className="mx-auto flex min-h-screen max-w-md flex-col justify-center px-5 py-10">
       <div className="card space-y-5">
+        {OFFLINE_MODE && <p className="notice" role="note">{t("offlineAuthNotice")}</p>}
         <div>
           <p className="badge border-brand/40 text-brand">{t("appName")}</p>
           <h1 className="mt-3 text-2xl font-black">{t("welcomeBack")}</h1>
